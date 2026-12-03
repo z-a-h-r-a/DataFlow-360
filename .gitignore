@@ -1,0 +1,38 @@
+# Environment
+**/.venv/
+**/venv/
+**/node_modules/
+
+# dbt artefacts
+**/target/
+**/dbt_packages/
+**/logs/
+**/package-lock.yml
+**/.user.yml
+
+# Local databases & model binaries
+**/*.duckdb
+**/*.duckdb.wal
+**/*.db
+**/*.sqlite
+**/*.pkl
+**/*.joblib
+**/*.pt
+**/*.onnx
+
+# Frontend build output
+**/dist/
+**/tsconfig.tsbuildinfo
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.ipynb_checkpoints/
+**/.pytest_cache/
+**/.ruff_cache/
+
+# Secrets / OS / editors
+**/.env
+**/.DS_Store
+**/.idea/
+**/.vscode/

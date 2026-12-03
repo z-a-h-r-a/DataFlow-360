@@ -1,0 +1,6 @@
+segment,customers,avg_recency_days,avg_frequency,avg_monetary,total_revenue
+Loyal,496,106.8,3.37,2085.57,1034442.68
+Champions,314,37.3,4.47,2859.93,898017.29
+At Risk,318,292.1,3.82,2434.11,774045.90
+Occasional,381,184.5,1.74,1185.35,451619.55
+Lost,380,501.9,1.52,945.36,359235.48

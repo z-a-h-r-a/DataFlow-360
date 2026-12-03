@@ -1,0 +1,42 @@
+name: "day01_elt"
+version: "1.0.0"
+config-version: 2
+
+profile: "day01_elt"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+docs-paths: ["docs"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+  - "logs"
+
+models:
+  day01_elt:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  day01_elt:
+    +schema: raw
+    raw_customers:
+      +column_types:
+        customer_zip_code_prefix: varchar
+    raw_sellers:
+      +column_types:
+        seller_zip_code_prefix: varchar
+
+tests:
+  day01_elt:
+    +severity: error

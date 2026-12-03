@@ -1,0 +1,11 @@
+day01_elt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "outputs/day01.duckdb"
+      threads: 4
+    ci:
+      type: duckdb
+      path: "outputs/day01_ci.duckdb"
+      threads: 2

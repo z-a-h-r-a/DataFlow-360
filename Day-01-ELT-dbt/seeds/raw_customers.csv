@@ -1,0 +1,2001 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+cust_00001,uniq_00001,04278,porto alegre,RS
+cust_00002,uniq_00002,33098,vitoria,ES
+cust_00003,uniq_00003,19289,brasilia,DF
+cust_00004,uniq_00004,89696,porto alegre,RS
+cust_00005,uniq_00005,12395,natal,RN
+cust_00006,uniq_00006,56302,maceio,AL
+cust_00007,uniq_00007,04905,rio de janeiro,RJ
+cust_00008,uniq_00008,29657,belo horizonte,MG
+cust_00009,uniq_00009,67237,brasilia,DF
+cust_00010,uniq_00010,04478,teresina,PI
+cust_00011,uniq_00011,27062,natal,RN
+cust_00012,uniq_00012,55987,natal,RN
+cust_00013,uniq_00013,59878,brasilia,DF
+cust_00014,uniq_00014,37463,maceio,AL
+cust_00015,uniq_00015,21926,sao paulo,SP
+cust_00016,uniq_00016,45597,cuiaba,MT
+cust_00017,uniq_00017,21379,vitoria,ES
+cust_00018,uniq_00018,45118,salvador,BA
+cust_00019,uniq_00019,13156,porto alegre,RS
+cust_00020,uniq_00020,13676,belem,PA
+cust_00021,uniq_00021,46082,fortaleza,CE
+cust_00022,uniq_00022,35671,teresina,PI
+cust_00023,uniq_00023,96647,rio de janeiro,RJ
+cust_00024,uniq_00024,71284,sao luis,MA
+cust_00025,uniq_00025,50615,porto alegre,RS
+cust_00026,uniq_00026,73357,belo horizonte,MG
+cust_00027,uniq_00027,83397,goiania,GO
+cust_00028,uniq_00028,48400,teresina,PI
+cust_00029,uniq_00029,26203,maceio,AL
+cust_00030,uniq_00030,07006,belo horizonte,MG
+cust_00031,uniq_00031,38930,brasilia,DF
+cust_00032,uniq_00032,31512,belo horizonte,MG
+cust_00033,uniq_00033,50823,porto alegre,RS
+cust_00034,uniq_00034,60429,vitoria,ES
+cust_00035,uniq_00035,22319,fortaleza,CE
+cust_00036,uniq_00036,47566,fortaleza,CE
+cust_00037,uniq_00037,88841,salvador,BA
+cust_00038,uniq_00038,92988,vitoria,ES
+cust_00039,uniq_00039,80840,belo horizonte,MG
+cust_00040,uniq_00040,71010,florianopolis,SC
+cust_00041,uniq_00041,22417,brasilia,DF
+cust_00042,uniq_00042,50735,sao luis,MA
+cust_00043,uniq_00043,84886,vitoria,ES
+cust_00044,uniq_00044,29785,natal,RN
+cust_00045,uniq_00045,08331,recife,PE
+cust_00046,uniq_00046,05207,brasilia,DF
+cust_00047,uniq_00047,53581,recife,PE
+cust_00048,uniq_00048,09675,vitoria,ES
+cust_00049,uniq_00049,75341,salvador,BA
+cust_00050,uniq_00050,28869,recife,PE
+cust_00051,uniq_00051,52856,campo grande,MS
+cust_00052,uniq_00052,19726,sao luis,MA
+cust_00053,uniq_00053,19301,vitoria,ES
+cust_00054,uniq_00054,98647,brasilia,DF
+cust_00055,uniq_00055,71644,natal,RN
+cust_00056,uniq_00056,98912,vitoria,ES
+cust_00057,uniq_00057,57155,maceio,AL
+cust_00058,uniq_00058,53350,maceio,AL
+cust_00059,uniq_00059,29746,fortaleza,CE
+cust_00060,uniq_00060,67784,curitiba,PR
+cust_00061,uniq_00061,12915,campo grande,MS
+cust_00062,uniq_00062,15371,rio de janeiro,RJ
+cust_00063,uniq_00063,83240,curitiba,PR
+cust_00064,uniq_00064,90192,florianopolis,SC
+cust_00065,uniq_00065,79172,cuiaba,MT
+cust_00066,uniq_00066,51432,belo horizonte,MG
+cust_00067,uniq_00067,79104,belem,PA
+cust_00068,uniq_00068,70352,sao luis,MA
+cust_00069,uniq_00069,73512,vitoria,ES
+cust_00070,uniq_00070,90166,sao paulo,SP
+cust_00071,uniq_00071,90353,porto alegre,RS
+cust_00072,uniq_00072,99419,natal,RN
+cust_00073,uniq_00073,85012,vitoria,ES
+cust_00074,uniq_00074,15621,recife,PE
+cust_00075,uniq_00075,57985,goiania,GO
+cust_00076,uniq_00076,60470,florianopolis,SC
+cust_00077,uniq_00077,95646,sao paulo,SP
+cust_00078,uniq_00078,66612,vitoria,ES
+cust_00079,uniq_00079,67542,florianopolis,SC
+cust_00080,uniq_00080,82959,porto alegre,RS
+cust_00081,uniq_00081,84748,goiania,GO
+cust_00082,uniq_00082,80818,joao pessoa,PB
+cust_00083,uniq_00083,21032,salvador,BA
+cust_00084,uniq_00084,22174,fortaleza,CE
+cust_00085,uniq_00085,70514,natal,RN
+cust_00086,uniq_00086,79504,sao paulo,SP
+cust_00087,uniq_00087,65042,recife,PE
+cust_00088,uniq_00088,15662,sao paulo,SP
+cust_00089,uniq_00089,41306,fortaleza,CE
+cust_00090,uniq_00090,08592,brasilia,DF
+cust_00091,uniq_00091,75364,brasilia,DF
+cust_00092,uniq_00092,12226,belo horizonte,MG
+cust_00093,uniq_00093,10071,campo grande,MS
+cust_00094,uniq_00094,17483,natal,RN
+cust_00095,uniq_00095,87474,curitiba,PR
+cust_00096,uniq_00096,73063,campo grande,MS
+cust_00097,uniq_00097,35741,florianopolis,SC
+cust_00098,uniq_00098,80507,joao pessoa,PB
+cust_00099,uniq_00099,28760,cuiaba,MT
+cust_00100,uniq_00100,99994,natal,RN
+cust_00101,uniq_00101,94447,salvador,BA
+cust_00102,uniq_00102,53296,goiania,GO
+cust_00103,uniq_00103,58422,fortaleza,CE
+cust_00104,uniq_00104,60177,joao pessoa,PB
+cust_00105,uniq_00105,33493,porto alegre,RS
+cust_00106,uniq_00106,09392,brasilia,DF
+cust_00107,uniq_00107,03757,recife,PE
+cust_00108,uniq_00108,73603,maceio,AL
+cust_00109,uniq_00109,78128,brasilia,DF
+cust_00110,uniq_00110,01942,brasilia,DF
+cust_00111,uniq_00111,93778,belo horizonte,MG
+cust_00112,uniq_00112,31007,rio de janeiro,RJ
+cust_00113,uniq_00113,05117,belo horizonte,MG
+cust_00114,uniq_00114,10287,recife,PE
+cust_00115,uniq_00115,32195,joao pessoa,PB
+cust_00116,uniq_00116,88684,vitoria,ES
+cust_00117,uniq_00117,29080,campo grande,MS
+cust_00118,uniq_00118,18342,natal,RN
+cust_00119,uniq_00119,76525,maceio,AL
+cust_00120,uniq_00120,32850,campo grande,MS
+cust_00121,uniq_00121,54354,campo grande,MS
+cust_00122,uniq_00122,13363,salvador,BA
+cust_00123,uniq_00123,87374,porto alegre,RS
+cust_00124,uniq_00124,47438,cuiaba,MT
+cust_00125,uniq_00125,54883,cuiaba,MT
+cust_00126,uniq_00126,96561,sao luis,MA
+cust_00127,uniq_00127,89259,rio de janeiro,RJ
+cust_00128,uniq_00128,08944,porto alegre,RS
+cust_00129,uniq_00129,96448,belem,PA
+cust_00130,uniq_00130,15322,recife,PE
+cust_00131,uniq_00131,26112,brasilia,DF
+cust_00132,uniq_00132,71292,salvador,BA
+cust_00133,uniq_00133,19373,sao luis,MA
+cust_00134,uniq_00134,25050,cuiaba,MT
+cust_00135,uniq_00135,61637,vitoria,ES
+cust_00136,uniq_00136,10880,brasilia,DF
+cust_00137,uniq_00137,73132,sao luis,MA
+cust_00138,uniq_00138,07630,porto alegre,RS
+cust_00139,uniq_00139,02934,natal,RN
+cust_00140,uniq_00140,99771,belo horizonte,MG
+cust_00141,uniq_00141,22798,brasilia,DF
+cust_00142,uniq_00142,64653,cuiaba,MT
+cust_00143,uniq_00143,29016,campo grande,MS
+cust_00144,uniq_00144,08685,belem,PA
+cust_00145,uniq_00145,50672,florianopolis,SC
+cust_00146,uniq_00146,52173,sao paulo,SP
+cust_00147,uniq_00147,60638,vitoria,ES
+cust_00148,uniq_00148,56444,goiania,GO
+cust_00149,uniq_00149,87752,natal,RN
+cust_00150,uniq_00150,21289,campo grande,MS
+cust_00151,uniq_00151,39890,salvador,BA
+cust_00152,uniq_00152,08665,salvador,BA
+cust_00153,uniq_00153,97434,maceio,AL
+cust_00154,uniq_00154,08989,natal,RN
+cust_00155,uniq_00155,08492,recife,PE
+cust_00156,uniq_00156,77569,rio de janeiro,RJ
+cust_00157,uniq_00157,66909,campo grande,MS
+cust_00158,uniq_00158,21635,joao pessoa,PB
+cust_00159,uniq_00159,67562,rio de janeiro,RJ
+cust_00160,uniq_00160,25356,belo horizonte,MG
+cust_00161,uniq_00161,78992,belo horizonte,MG
+cust_00162,uniq_00162,89501,belo horizonte,MG
+cust_00163,uniq_00163,53923,brasilia,DF
+cust_00164,uniq_00164,75668,porto alegre,RS
+cust_00165,uniq_00165,76880,brasilia,DF
+cust_00166,uniq_00166,06209,teresina,PI
+cust_00167,uniq_00167,11745,teresina,PI
+cust_00168,uniq_00168,87163,cuiaba,MT
+cust_00169,uniq_00169,75085,maceio,AL
+cust_00170,uniq_00170,42467,joao pessoa,PB
+cust_00171,uniq_00171,27772,vitoria,ES
+cust_00172,uniq_00172,32285,recife,PE
+cust_00173,uniq_00173,52876,vitoria,ES
+cust_00174,uniq_00174,89039,curitiba,PR
+cust_00175,uniq_00175,60929,goiania,GO
+cust_00176,uniq_00176,99548,recife,PE
+cust_00177,uniq_00177,02220,belo horizonte,MG
+cust_00178,uniq_00178,82416,sao luis,MA
+cust_00179,uniq_00179,14104,maceio,AL
+cust_00180,uniq_00180,71468,belo horizonte,MG
+cust_00181,uniq_00181,67307,salvador,BA
+cust_00182,uniq_00182,18361,vitoria,ES
+cust_00183,uniq_00183,10016,fortaleza,CE
+cust_00184,uniq_00184,49434,brasilia,DF
+cust_00185,uniq_00185,21676,goiania,GO
+cust_00186,uniq_00186,72200,sao luis,MA
+cust_00187,uniq_00187,81173,goiania,GO
+cust_00188,uniq_00188,02025,joao pessoa,PB
+cust_00189,uniq_00189,40240,natal,RN
+cust_00190,uniq_00190,18601,porto alegre,RS
+cust_00191,uniq_00191,16129,vitoria,ES
+cust_00192,uniq_00192,98310,porto alegre,RS
+cust_00193,uniq_00193,21374,natal,RN
+cust_00194,uniq_00194,37930,vitoria,ES
+cust_00195,uniq_00195,28607,teresina,PI
+cust_00196,uniq_00196,27685,recife,PE
+cust_00197,uniq_00197,67244,vitoria,ES
+cust_00198,uniq_00198,33914,campo grande,MS
+cust_00199,uniq_00199,13097,rio de janeiro,RJ
+cust_00200,uniq_00200,37265,cuiaba,MT
+cust_00201,uniq_00201,01464,rio de janeiro,RJ
+cust_00202,uniq_00202,18146,recife,PE
+cust_00203,uniq_00203,22178,vitoria,ES
+cust_00204,uniq_00204,73309,sao luis,MA
+cust_00205,uniq_00205,74519,cuiaba,MT
+cust_00206,uniq_00206,15663,sao paulo,SP
+cust_00207,uniq_00207,91573,belo horizonte,MG
+cust_00208,uniq_00208,72511,curitiba,PR
+cust_00209,uniq_00209,49393,rio de janeiro,RJ
+cust_00210,uniq_00210,73420,maceio,AL
+cust_00211,uniq_00211,57333,curitiba,PR
+cust_00212,uniq_00212,06482,curitiba,PR
+cust_00213,uniq_00213,48795,goiania,GO
+cust_00214,uniq_00214,47898,rio de janeiro,RJ
+cust_00215,uniq_00215,90399,salvador,BA
+cust_00216,uniq_00216,88416,brasilia,DF
+cust_00217,uniq_00217,47357,porto alegre,RS
+cust_00218,uniq_00218,54264,natal,RN
+cust_00219,uniq_00219,99235,teresina,PI
+cust_00220,uniq_00220,32029,curitiba,PR
+cust_00221,uniq_00221,24206,florianopolis,SC
+cust_00222,uniq_00222,04248,cuiaba,MT
+cust_00223,uniq_00223,97542,florianopolis,SC
+cust_00224,uniq_00224,54964,recife,PE
+cust_00225,uniq_00225,35970,brasilia,DF
+cust_00226,uniq_00226,92917,florianopolis,SC
+cust_00227,uniq_00227,51140,porto alegre,RS
+cust_00228,uniq_00228,62694,rio de janeiro,RJ
+cust_00229,uniq_00229,27158,brasilia,DF
+cust_00230,uniq_00230,46830,sao luis,MA
+cust_00231,uniq_00231,30831,goiania,GO
+cust_00232,uniq_00232,04101,brasilia,DF
+cust_00233,uniq_00233,53227,salvador,BA
+cust_00234,uniq_00234,37517,recife,PE
+cust_00235,uniq_00235,37585,belo horizonte,MG
+cust_00236,uniq_00236,85080,fortaleza,CE
+cust_00237,uniq_00237,53386,joao pessoa,PB
+cust_00238,uniq_00238,44404,natal,RN
+cust_00239,uniq_00239,16118,sao paulo,SP
+cust_00240,uniq_00240,24405,vitoria,ES
+cust_00241,uniq_00241,35795,maceio,AL
+cust_00242,uniq_00242,15208,rio de janeiro,RJ
+cust_00243,uniq_00243,57959,teresina,PI
+cust_00244,uniq_00244,96491,fortaleza,CE
+cust_00245,uniq_00245,58199,recife,PE
+cust_00246,uniq_00246,68033,teresina,PI
+cust_00247,uniq_00247,51488,porto alegre,RS
+cust_00248,uniq_00248,25914,maceio,AL
+cust_00249,uniq_00249,06817,vitoria,ES
+cust_00250,uniq_00250,01221,cuiaba,MT
+cust_00251,uniq_00251,71575,joao pessoa,PB
+cust_00252,uniq_00252,48739,salvador,BA
+cust_00253,uniq_00253,10171,cuiaba,MT
+cust_00254,uniq_00254,82678,recife,PE
+cust_00255,uniq_00255,87951,recife,PE
+cust_00256,uniq_00256,95339,porto alegre,RS
+cust_00257,uniq_00257,67469,goiania,GO
+cust_00258,uniq_00258,88410,goiania,GO
+cust_00259,uniq_00259,43753,cuiaba,MT
+cust_00260,uniq_00260,92384,belem,PA
+cust_00261,uniq_00261,73667,goiania,GO
+cust_00262,uniq_00262,26144,curitiba,PR
+cust_00263,uniq_00263,88153,cuiaba,MT
+cust_00264,uniq_00264,89777,belem,PA
+cust_00265,uniq_00265,81676,florianopolis,SC
+cust_00266,uniq_00266,40446,maceio,AL
+cust_00267,uniq_00267,72819,belem,PA
+cust_00268,uniq_00268,40829,sao paulo,SP
+cust_00269,uniq_00269,28549,goiania,GO
+cust_00270,uniq_00270,77019,cuiaba,MT
+cust_00271,uniq_00271,86813,teresina,PI
+cust_00272,uniq_00272,61946,recife,PE
+cust_00273,uniq_00273,58954,sao luis,MA
+cust_00274,uniq_00274,68000,salvador,BA
+cust_00275,uniq_00275,97463,campo grande,MS
+cust_00276,uniq_00276,87356,florianopolis,SC
+cust_00277,uniq_00277,38196,belo horizonte,MG
+cust_00278,uniq_00278,88012,joao pessoa,PB
+cust_00279,uniq_00279,44933,teresina,PI
+cust_00280,uniq_00280,99453,belo horizonte,MG
+cust_00281,uniq_00281,89184,brasilia,DF
+cust_00282,uniq_00282,30444,goiania,GO
+cust_00283,uniq_00283,20313,salvador,BA
+cust_00284,uniq_00284,07057,sao paulo,SP
+cust_00285,uniq_00285,63277,brasilia,DF
+cust_00286,uniq_00286,10545,teresina,PI
+cust_00287,uniq_00287,55321,sao luis,MA
+cust_00288,uniq_00288,26485,maceio,AL
+cust_00289,uniq_00289,65799,belem,PA
+cust_00290,uniq_00290,32979,belem,PA
+cust_00291,uniq_00291,86990,curitiba,PR
+cust_00292,uniq_00292,99430,sao paulo,SP
+cust_00293,uniq_00293,56724,porto alegre,RS
+cust_00294,uniq_00294,24053,brasilia,DF
+cust_00295,uniq_00295,61889,joao pessoa,PB
+cust_00296,uniq_00296,74060,rio de janeiro,RJ
+cust_00297,uniq_00297,16906,brasilia,DF
+cust_00298,uniq_00298,18477,sao luis,MA
+cust_00299,uniq_00299,88500,sao luis,MA
+cust_00300,uniq_00300,74259,joao pessoa,PB
+cust_00301,uniq_00301,42588,teresina,PI
+cust_00302,uniq_00302,81301,sao luis,MA
+cust_00303,uniq_00303,56933,joao pessoa,PB
+cust_00304,uniq_00304,59446,natal,RN
+cust_00305,uniq_00305,98472,florianopolis,SC
+cust_00306,uniq_00306,59991,campo grande,MS
+cust_00307,uniq_00307,99536,vitoria,ES
+cust_00308,uniq_00308,84579,brasilia,DF
+cust_00309,uniq_00309,69327,vitoria,ES
+cust_00310,uniq_00310,83149,campo grande,MS
+cust_00311,uniq_00311,36992,brasilia,DF
+cust_00312,uniq_00312,11155,sao luis,MA
+cust_00313,uniq_00313,31735,goiania,GO
+cust_00314,uniq_00314,45020,vitoria,ES
+cust_00315,uniq_00315,71798,recife,PE
+cust_00316,uniq_00316,19136,belo horizonte,MG
+cust_00317,uniq_00317,31311,curitiba,PR
+cust_00318,uniq_00318,91957,belem,PA
+cust_00319,uniq_00319,93591,curitiba,PR
+cust_00320,uniq_00320,09418,salvador,BA
+cust_00321,uniq_00321,54424,cuiaba,MT
+cust_00322,uniq_00322,72121,recife,PE
+cust_00323,uniq_00323,55496,sao luis,MA
+cust_00324,uniq_00324,28110,rio de janeiro,RJ
+cust_00325,uniq_00325,52049,cuiaba,MT
+cust_00326,uniq_00326,92163,maceio,AL
+cust_00327,uniq_00327,76456,sao paulo,SP
+cust_00328,uniq_00328,63518,belem,PA
+cust_00329,uniq_00329,47105,sao paulo,SP
+cust_00330,uniq_00330,99759,goiania,GO
+cust_00331,uniq_00331,55921,belem,PA
+cust_00332,uniq_00332,98978,natal,RN
+cust_00333,uniq_00333,80069,natal,RN
+cust_00334,uniq_00334,64993,brasilia,DF
+cust_00335,uniq_00335,36774,brasilia,DF
+cust_00336,uniq_00336,64654,cuiaba,MT
+cust_00337,uniq_00337,51968,sao paulo,SP
+cust_00338,uniq_00338,88670,recife,PE
+cust_00339,uniq_00339,95919,belem,PA
+cust_00340,uniq_00340,62261,florianopolis,SC
+cust_00341,uniq_00341,82560,curitiba,PR
+cust_00342,uniq_00342,04534,natal,RN
+cust_00343,uniq_00343,78580,belem,PA
+cust_00344,uniq_00344,87900,maceio,AL
+cust_00345,uniq_00345,12003,sao paulo,SP
+cust_00346,uniq_00346,18786,cuiaba,MT
+cust_00347,uniq_00347,24819,sao luis,MA
+cust_00348,uniq_00348,35099,rio de janeiro,RJ
+cust_00349,uniq_00349,43906,belem,PA
+cust_00350,uniq_00350,60598,salvador,BA
+cust_00351,uniq_00351,45236,recife,PE
+cust_00352,uniq_00352,37471,belem,PA
+cust_00353,uniq_00353,34065,cuiaba,MT
+cust_00354,uniq_00354,62644,belo horizonte,MG
+cust_00355,uniq_00355,99176,sao paulo,SP
+cust_00356,uniq_00356,07826,natal,RN
+cust_00357,uniq_00357,30389,fortaleza,CE
+cust_00358,uniq_00358,86426,belo horizonte,MG
+cust_00359,uniq_00359,99858,rio de janeiro,RJ
+cust_00360,uniq_00360,33411,sao paulo,SP
+cust_00361,uniq_00361,03671,salvador,BA
+cust_00362,uniq_00362,20973,teresina,PI
+cust_00363,uniq_00363,17544,brasilia,DF
+cust_00364,uniq_00364,88747,campo grande,MS
+cust_00365,uniq_00365,74920,porto alegre,RS
+cust_00366,uniq_00366,61952,salvador,BA
+cust_00367,uniq_00367,49351,vitoria,ES
+cust_00368,uniq_00368,80415,florianopolis,SC
+cust_00369,uniq_00369,99032,teresina,PI
+cust_00370,uniq_00370,22465,porto alegre,RS
+cust_00371,uniq_00371,15168,goiania,GO
+cust_00372,uniq_00372,04365,maceio,AL
+cust_00373,uniq_00373,76470,goiania,GO
+cust_00374,uniq_00374,52990,belem,PA
+cust_00375,uniq_00375,10961,salvador,BA
+cust_00376,uniq_00376,91520,maceio,AL
+cust_00377,uniq_00377,14356,brasilia,DF
+cust_00378,uniq_00378,90687,goiania,GO
+cust_00379,uniq_00379,16866,teresina,PI
+cust_00380,uniq_00380,06383,maceio,AL
+cust_00381,uniq_00381,70827,fortaleza,CE
+cust_00382,uniq_00382,87706,cuiaba,MT
+cust_00383,uniq_00383,10038,fortaleza,CE
+cust_00384,uniq_00384,85874,joao pessoa,PB
+cust_00385,uniq_00385,02658,recife,PE
+cust_00386,uniq_00386,65251,cuiaba,MT
+cust_00387,uniq_00387,57822,porto alegre,RS
+cust_00388,uniq_00388,84307,fortaleza,CE
+cust_00389,uniq_00389,93708,sao luis,MA
+cust_00390,uniq_00390,58080,curitiba,PR
+cust_00391,uniq_00391,97180,florianopolis,SC
+cust_00392,uniq_00392,86256,joao pessoa,PB
+cust_00393,uniq_00393,81728,vitoria,ES
+cust_00394,uniq_00394,64372,natal,RN
+cust_00395,uniq_00395,58091,sao luis,MA
+cust_00396,uniq_00396,36179,maceio,AL
+cust_00397,uniq_00397,33177,recife,PE
+cust_00398,uniq_00398,37559,belo horizonte,MG
+cust_00399,uniq_00399,32963,sao luis,MA
+cust_00400,uniq_00400,75691,sao luis,MA
+cust_00401,uniq_00401,88580,teresina,PI
+cust_00402,uniq_00402,45092,belem,PA
+cust_00403,uniq_00403,65789,sao paulo,SP
+cust_00404,uniq_00404,24834,recife,PE
+cust_00405,uniq_00405,28802,campo grande,MS
+cust_00406,uniq_00406,34862,fortaleza,CE
+cust_00407,uniq_00407,37655,recife,PE
+cust_00408,uniq_00408,92905,teresina,PI
+cust_00409,uniq_00409,73848,vitoria,ES
+cust_00410,uniq_00410,68715,sao paulo,SP
+cust_00411,uniq_00411,12221,salvador,BA
+cust_00412,uniq_00412,95381,brasilia,DF
+cust_00413,uniq_00413,65038,cuiaba,MT
+cust_00414,uniq_00414,32499,natal,RN
+cust_00415,uniq_00415,85659,campo grande,MS
+cust_00416,uniq_00416,59743,campo grande,MS
+cust_00417,uniq_00417,13196,sao paulo,SP
+cust_00418,uniq_00418,30045,goiania,GO
+cust_00419,uniq_00419,91673,belem,PA
+cust_00420,uniq_00420,41135,brasilia,DF
+cust_00421,uniq_00421,49368,maceio,AL
+cust_00422,uniq_00422,73544,campo grande,MS
+cust_00423,uniq_00423,46056,joao pessoa,PB
+cust_00424,uniq_00424,98771,cuiaba,MT
+cust_00425,uniq_00425,44357,natal,RN
+cust_00426,uniq_00426,93124,fortaleza,CE
+cust_00427,uniq_00427,36509,sao luis,MA
+cust_00428,uniq_00428,33951,goiania,GO
+cust_00429,uniq_00429,16814,brasilia,DF
+cust_00430,uniq_00430,42359,salvador,BA
+cust_00431,uniq_00431,98370,porto alegre,RS
+cust_00432,uniq_00432,91461,natal,RN
+cust_00433,uniq_00433,26105,florianopolis,SC
+cust_00434,uniq_00434,97810,salvador,BA
+cust_00435,uniq_00435,37241,campo grande,MS
+cust_00436,uniq_00436,69765,maceio,AL
+cust_00437,uniq_00437,38093,teresina,PI
+cust_00438,uniq_00438,26443,porto alegre,RS
+cust_00439,uniq_00439,30816,goiania,GO
+cust_00440,uniq_00440,24519,fortaleza,CE
+cust_00441,uniq_00441,02854,goiania,GO
+cust_00442,uniq_00442,17591,natal,RN
+cust_00443,uniq_00443,06965,vitoria,ES
+cust_00444,uniq_00444,73529,rio de janeiro,RJ
+cust_00445,uniq_00445,92411,goiania,GO
+cust_00446,uniq_00446,84606,curitiba,PR
+cust_00447,uniq_00447,14446,campo grande,MS
+cust_00448,uniq_00448,76243,sao paulo,SP
+cust_00449,uniq_00449,62524,goiania,GO
+cust_00450,uniq_00450,58733,campo grande,MS
+cust_00451,uniq_00451,25164,recife,PE
+cust_00452,uniq_00452,34092,rio de janeiro,RJ
+cust_00453,uniq_00453,15953,campo grande,MS
+cust_00454,uniq_00454,53521,belo horizonte,MG
+cust_00455,uniq_00455,10710,campo grande,MS
+cust_00456,uniq_00456,83502,maceio,AL
+cust_00457,uniq_00457,20887,rio de janeiro,RJ
+cust_00458,uniq_00458,74772,curitiba,PR
+cust_00459,uniq_00459,12164,goiania,GO
+cust_00460,uniq_00460,16525,brasilia,DF
+cust_00461,uniq_00461,55548,natal,RN
+cust_00462,uniq_00462,79135,teresina,PI
+cust_00463,uniq_00463,30581,teresina,PI
+cust_00464,uniq_00464,50856,joao pessoa,PB
+cust_00465,uniq_00465,59028,sao luis,MA
+cust_00466,uniq_00466,78139,goiania,GO
+cust_00467,uniq_00467,41026,cuiaba,MT
+cust_00468,uniq_00468,82399,maceio,AL
+cust_00469,uniq_00469,80905,rio de janeiro,RJ
+cust_00470,uniq_00470,28235,porto alegre,RS
+cust_00471,uniq_00471,35687,salvador,BA
+cust_00472,uniq_00472,21585,belo horizonte,MG
+cust_00473,uniq_00473,23782,brasilia,DF
+cust_00474,uniq_00474,10838,natal,RN
+cust_00475,uniq_00475,01350,florianopolis,SC
+cust_00476,uniq_00476,60048,cuiaba,MT
+cust_00477,uniq_00477,62592,teresina,PI
+cust_00478,uniq_00478,05278,goiania,GO
+cust_00479,uniq_00479,38762,brasilia,DF
+cust_00480,uniq_00480,93141,goiania,GO
+cust_00481,uniq_00481,10329,sao luis,MA
+cust_00482,uniq_00482,35675,brasilia,DF
+cust_00483,uniq_00483,87662,maceio,AL
+cust_00484,uniq_00484,56723,salvador,BA
+cust_00485,uniq_00485,72376,porto alegre,RS
+cust_00486,uniq_00486,85886,brasilia,DF
+cust_00487,uniq_00487,35816,curitiba,PR
+cust_00488,uniq_00488,10359,curitiba,PR
+cust_00489,uniq_00489,22747,rio de janeiro,RJ
+cust_00490,uniq_00490,78993,goiania,GO
+cust_00491,uniq_00491,38828,maceio,AL
+cust_00492,uniq_00492,17299,sao luis,MA
+cust_00493,uniq_00493,91266,sao luis,MA
+cust_00494,uniq_00494,92715,goiania,GO
+cust_00495,uniq_00495,36683,belem,PA
+cust_00496,uniq_00496,71776,joao pessoa,PB
+cust_00497,uniq_00497,58377,campo grande,MS
+cust_00498,uniq_00498,79385,belo horizonte,MG
+cust_00499,uniq_00499,57626,rio de janeiro,RJ
+cust_00500,uniq_00500,80129,recife,PE
+cust_00501,uniq_00501,04390,vitoria,ES
+cust_00502,uniq_00502,31005,belo horizonte,MG
+cust_00503,uniq_00503,77955,maceio,AL
+cust_00504,uniq_00504,89117,sao paulo,SP
+cust_00505,uniq_00505,76529,vitoria,ES
+cust_00506,uniq_00506,23962,rio de janeiro,RJ
+cust_00507,uniq_00507,69021,campo grande,MS
+cust_00508,uniq_00508,37458,sao luis,MA
+cust_00509,uniq_00509,77720,florianopolis,SC
+cust_00510,uniq_00510,84202,cuiaba,MT
+cust_00511,uniq_00511,12959,campo grande,MS
+cust_00512,uniq_00512,46607,campo grande,MS
+cust_00513,uniq_00513,44687,cuiaba,MT
+cust_00514,uniq_00514,88835,recife,PE
+cust_00515,uniq_00515,22079,porto alegre,RS
+cust_00516,uniq_00516,54955,recife,PE
+cust_00517,uniq_00517,38777,campo grande,MS
+cust_00518,uniq_00518,73102,belem,PA
+cust_00519,uniq_00519,60614,rio de janeiro,RJ
+cust_00520,uniq_00520,42224,belo horizonte,MG
+cust_00521,uniq_00521,43372,vitoria,ES
+cust_00522,uniq_00522,53976,porto alegre,RS
+cust_00523,uniq_00523,01150,joao pessoa,PB
+cust_00524,uniq_00524,61552,natal,RN
+cust_00525,uniq_00525,08104,cuiaba,MT
+cust_00526,uniq_00526,68952,salvador,BA
+cust_00527,uniq_00527,82609,fortaleza,CE
+cust_00528,uniq_00528,82973,campo grande,MS
+cust_00529,uniq_00529,07764,sao luis,MA
+cust_00530,uniq_00530,36003,salvador,BA
+cust_00531,uniq_00531,18172,natal,RN
+cust_00532,uniq_00532,58424,goiania,GO
+cust_00533,uniq_00533,16915,campo grande,MS
+cust_00534,uniq_00534,83578,sao paulo,SP
+cust_00535,uniq_00535,32365,teresina,PI
+cust_00536,uniq_00536,41730,florianopolis,SC
+cust_00537,uniq_00537,02792,natal,RN
+cust_00538,uniq_00538,54476,natal,RN
+cust_00539,uniq_00539,30451,belo horizonte,MG
+cust_00540,uniq_00540,61482,porto alegre,RS
+cust_00541,uniq_00541,85896,porto alegre,RS
+cust_00542,uniq_00542,66323,curitiba,PR
+cust_00543,uniq_00543,67698,goiania,GO
+cust_00544,uniq_00544,55459,vitoria,ES
+cust_00545,uniq_00545,62894,campo grande,MS
+cust_00546,uniq_00546,60871,brasilia,DF
+cust_00547,uniq_00547,19958,natal,RN
+cust_00548,uniq_00548,25983,belem,PA
+cust_00549,uniq_00549,67616,teresina,PI
+cust_00550,uniq_00550,10150,curitiba,PR
+cust_00551,uniq_00551,55387,vitoria,ES
+cust_00552,uniq_00552,67550,recife,PE
+cust_00553,uniq_00553,01336,vitoria,ES
+cust_00554,uniq_00554,96164,goiania,GO
+cust_00555,uniq_00555,77931,goiania,GO
+cust_00556,uniq_00556,87499,maceio,AL
+cust_00557,uniq_00557,20476,campo grande,MS
+cust_00558,uniq_00558,71592,sao luis,MA
+cust_00559,uniq_00559,46236,campo grande,MS
+cust_00560,uniq_00560,73340,recife,PE
+cust_00561,uniq_00561,50441,natal,RN
+cust_00562,uniq_00562,43176,sao luis,MA
+cust_00563,uniq_00563,92422,salvador,BA
+cust_00564,uniq_00564,75946,brasilia,DF
+cust_00565,uniq_00565,31613,belem,PA
+cust_00566,uniq_00566,06720,cuiaba,MT
+cust_00567,uniq_00567,98609,recife,PE
+cust_00568,uniq_00568,93435,campo grande,MS
+cust_00569,uniq_00569,51604,belem,PA
+cust_00570,uniq_00570,65923,curitiba,PR
+cust_00571,uniq_00571,17547,rio de janeiro,RJ
+cust_00572,uniq_00572,78356,joao pessoa,PB
+cust_00573,uniq_00573,14154,recife,PE
+cust_00574,uniq_00574,14069,sao luis,MA
+cust_00575,uniq_00575,60890,joao pessoa,PB
+cust_00576,uniq_00576,95692,sao paulo,SP
+cust_00577,uniq_00577,54736,curitiba,PR
+cust_00578,uniq_00578,10807,curitiba,PR
+cust_00579,uniq_00579,35737,campo grande,MS
+cust_00580,uniq_00580,82691,recife,PE
+cust_00581,uniq_00581,86175,belem,PA
+cust_00582,uniq_00582,44065,belo horizonte,MG
+cust_00583,uniq_00583,50808,natal,RN
+cust_00584,uniq_00584,83155,recife,PE
+cust_00585,uniq_00585,71912,campo grande,MS
+cust_00586,uniq_00586,81931,rio de janeiro,RJ
+cust_00587,uniq_00587,31771,belo horizonte,MG
+cust_00588,uniq_00588,30817,goiania,GO
+cust_00589,uniq_00589,57881,belo horizonte,MG
+cust_00590,uniq_00590,84066,porto alegre,RS
+cust_00591,uniq_00591,59153,porto alegre,RS
+cust_00592,uniq_00592,91964,florianopolis,SC
+cust_00593,uniq_00593,04794,goiania,GO
+cust_00594,uniq_00594,43516,rio de janeiro,RJ
+cust_00595,uniq_00595,39452,rio de janeiro,RJ
+cust_00596,uniq_00596,50131,fortaleza,CE
+cust_00597,uniq_00597,20080,cuiaba,MT
+cust_00598,uniq_00598,70621,brasilia,DF
+cust_00599,uniq_00599,75177,cuiaba,MT
+cust_00600,uniq_00600,23280,florianopolis,SC
+cust_00601,uniq_00601,11350,florianopolis,SC
+cust_00602,uniq_00602,51140,teresina,PI
+cust_00603,uniq_00603,90539,teresina,PI
+cust_00604,uniq_00604,66230,brasilia,DF
+cust_00605,uniq_00605,19758,maceio,AL
+cust_00606,uniq_00606,61443,brasilia,DF
+cust_00607,uniq_00607,61236,vitoria,ES
+cust_00608,uniq_00608,88404,vitoria,ES
+cust_00609,uniq_00609,61981,sao paulo,SP
+cust_00610,uniq_00610,89815,goiania,GO
+cust_00611,uniq_00611,21706,natal,RN
+cust_00612,uniq_00612,58898,belo horizonte,MG
+cust_00613,uniq_00613,78014,fortaleza,CE
+cust_00614,uniq_00614,84746,goiania,GO
+cust_00615,uniq_00615,91480,cuiaba,MT
+cust_00616,uniq_00616,60878,vitoria,ES
+cust_00617,uniq_00617,27111,goiania,GO
+cust_00618,uniq_00618,64335,belem,PA
+cust_00619,uniq_00619,32091,porto alegre,RS
+cust_00620,uniq_00620,75963,belem,PA
+cust_00621,uniq_00621,76341,fortaleza,CE
+cust_00622,uniq_00622,92655,goiania,GO
+cust_00623,uniq_00623,03875,goiania,GO
+cust_00624,uniq_00624,36976,belem,PA
+cust_00625,uniq_00625,75177,sao paulo,SP
+cust_00626,uniq_00626,80482,rio de janeiro,RJ
+cust_00627,uniq_00627,38512,campo grande,MS
+cust_00628,uniq_00628,80569,brasilia,DF
+cust_00629,uniq_00629,29705,fortaleza,CE
+cust_00630,uniq_00630,82381,salvador,BA
+cust_00631,uniq_00631,89835,vitoria,ES
+cust_00632,uniq_00632,83345,curitiba,PR
+cust_00633,uniq_00633,83242,porto alegre,RS
+cust_00634,uniq_00634,41492,rio de janeiro,RJ
+cust_00635,uniq_00635,05373,sao luis,MA
+cust_00636,uniq_00636,48823,maceio,AL
+cust_00637,uniq_00637,12813,curitiba,PR
+cust_00638,uniq_00638,43823,goiania,GO
+cust_00639,uniq_00639,24021,cuiaba,MT
+cust_00640,uniq_00640,18322,salvador,BA
+cust_00641,uniq_00641,48953,natal,RN
+cust_00642,uniq_00642,66771,joao pessoa,PB
+cust_00643,uniq_00643,22567,vitoria,ES
+cust_00644,uniq_00644,64156,vitoria,ES
+cust_00645,uniq_00645,98853,goiania,GO
+cust_00646,uniq_00646,16095,recife,PE
+cust_00647,uniq_00647,10869,sao luis,MA
+cust_00648,uniq_00648,99848,curitiba,PR
+cust_00649,uniq_00649,89647,brasilia,DF
+cust_00650,uniq_00650,74048,belem,PA
+cust_00651,uniq_00651,12836,fortaleza,CE
+cust_00652,uniq_00652,02824,belem,PA
+cust_00653,uniq_00653,71329,vitoria,ES
+cust_00654,uniq_00654,60609,porto alegre,RS
+cust_00655,uniq_00655,89188,fortaleza,CE
+cust_00656,uniq_00656,77619,vitoria,ES
+cust_00657,uniq_00657,84695,belem,PA
+cust_00658,uniq_00658,15201,fortaleza,CE
+cust_00659,uniq_00659,62797,brasilia,DF
+cust_00660,uniq_00660,82205,sao paulo,SP
+cust_00661,uniq_00661,43992,natal,RN
+cust_00662,uniq_00662,30015,teresina,PI
+cust_00663,uniq_00663,84283,belo horizonte,MG
+cust_00664,uniq_00664,92891,sao luis,MA
+cust_00665,uniq_00665,86097,goiania,GO
+cust_00666,uniq_00666,16292,cuiaba,MT
+cust_00667,uniq_00667,06943,curitiba,PR
+cust_00668,uniq_00668,40893,rio de janeiro,RJ
+cust_00669,uniq_00669,16220,campo grande,MS
+cust_00670,uniq_00670,31775,porto alegre,RS
+cust_00671,uniq_00671,18781,natal,RN
+cust_00672,uniq_00672,60459,belem,PA
+cust_00673,uniq_00673,88881,fortaleza,CE
+cust_00674,uniq_00674,55935,natal,RN
+cust_00675,uniq_00675,98290,maceio,AL
+cust_00676,uniq_00676,55379,curitiba,PR
+cust_00677,uniq_00677,65139,porto alegre,RS
+cust_00678,uniq_00678,54492,teresina,PI
+cust_00679,uniq_00679,05288,vitoria,ES
+cust_00680,uniq_00680,29477,fortaleza,CE
+cust_00681,uniq_00681,59287,sao luis,MA
+cust_00682,uniq_00682,48537,brasilia,DF
+cust_00683,uniq_00683,90873,porto alegre,RS
+cust_00684,uniq_00684,72364,fortaleza,CE
+cust_00685,uniq_00685,08936,fortaleza,CE
+cust_00686,uniq_00686,37160,belem,PA
+cust_00687,uniq_00687,17011,salvador,BA
+cust_00688,uniq_00688,13015,sao luis,MA
+cust_00689,uniq_00689,85109,salvador,BA
+cust_00690,uniq_00690,03799,teresina,PI
+cust_00691,uniq_00691,44713,rio de janeiro,RJ
+cust_00692,uniq_00692,17505,brasilia,DF
+cust_00693,uniq_00693,27896,maceio,AL
+cust_00694,uniq_00694,73641,belo horizonte,MG
+cust_00695,uniq_00695,77858,salvador,BA
+cust_00696,uniq_00696,31539,salvador,BA
+cust_00697,uniq_00697,20340,recife,PE
+cust_00698,uniq_00698,01371,teresina,PI
+cust_00699,uniq_00699,19964,vitoria,ES
+cust_00700,uniq_00700,71807,curitiba,PR
+cust_00701,uniq_00701,23871,vitoria,ES
+cust_00702,uniq_00702,87646,porto alegre,RS
+cust_00703,uniq_00703,18275,sao paulo,SP
+cust_00704,uniq_00704,47955,sao paulo,SP
+cust_00705,uniq_00705,78182,brasilia,DF
+cust_00706,uniq_00706,03068,recife,PE
+cust_00707,uniq_00707,35782,florianopolis,SC
+cust_00708,uniq_00708,17614,rio de janeiro,RJ
+cust_00709,uniq_00709,69955,cuiaba,MT
+cust_00710,uniq_00710,98735,porto alegre,RS
+cust_00711,uniq_00711,63422,belo horizonte,MG
+cust_00712,uniq_00712,48453,sao luis,MA
+cust_00713,uniq_00713,78812,joao pessoa,PB
+cust_00714,uniq_00714,60245,porto alegre,RS
+cust_00715,uniq_00715,30038,joao pessoa,PB
+cust_00716,uniq_00716,06683,teresina,PI
+cust_00717,uniq_00717,40535,joao pessoa,PB
+cust_00718,uniq_00718,85323,sao luis,MA
+cust_00719,uniq_00719,08972,sao paulo,SP
+cust_00720,uniq_00720,53640,campo grande,MS
+cust_00721,uniq_00721,90928,cuiaba,MT
+cust_00722,uniq_00722,65260,porto alegre,RS
+cust_00723,uniq_00723,10632,sao luis,MA
+cust_00724,uniq_00724,43219,belo horizonte,MG
+cust_00725,uniq_00725,20442,teresina,PI
+cust_00726,uniq_00726,17540,belo horizonte,MG
+cust_00727,uniq_00727,82830,vitoria,ES
+cust_00728,uniq_00728,72874,maceio,AL
+cust_00729,uniq_00729,50925,recife,PE
+cust_00730,uniq_00730,70541,teresina,PI
+cust_00731,uniq_00731,60469,goiania,GO
+cust_00732,uniq_00732,80354,joao pessoa,PB
+cust_00733,uniq_00733,13999,cuiaba,MT
+cust_00734,uniq_00734,86814,porto alegre,RS
+cust_00735,uniq_00735,95481,natal,RN
+cust_00736,uniq_00736,57370,salvador,BA
+cust_00737,uniq_00737,30949,sao luis,MA
+cust_00738,uniq_00738,45424,cuiaba,MT
+cust_00739,uniq_00739,53262,sao luis,MA
+cust_00740,uniq_00740,96631,cuiaba,MT
+cust_00741,uniq_00741,41966,porto alegre,RS
+cust_00742,uniq_00742,41963,cuiaba,MT
+cust_00743,uniq_00743,50060,vitoria,ES
+cust_00744,uniq_00744,91023,curitiba,PR
+cust_00745,uniq_00745,09799,campo grande,MS
+cust_00746,uniq_00746,12188,belo horizonte,MG
+cust_00747,uniq_00747,57606,belo horizonte,MG
+cust_00748,uniq_00748,98594,porto alegre,RS
+cust_00749,uniq_00749,18054,fortaleza,CE
+cust_00750,uniq_00750,08861,natal,RN
+cust_00751,uniq_00751,74608,maceio,AL
+cust_00752,uniq_00752,44207,natal,RN
+cust_00753,uniq_00753,54845,porto alegre,RS
+cust_00754,uniq_00754,88207,fortaleza,CE
+cust_00755,uniq_00755,95510,cuiaba,MT
+cust_00756,uniq_00756,38700,rio de janeiro,RJ
+cust_00757,uniq_00757,41953,teresina,PI
+cust_00758,uniq_00758,14579,fortaleza,CE
+cust_00759,uniq_00759,67507,maceio,AL
+cust_00760,uniq_00760,21280,salvador,BA
+cust_00761,uniq_00761,30392,campo grande,MS
+cust_00762,uniq_00762,46890,porto alegre,RS
+cust_00763,uniq_00763,49176,natal,RN
+cust_00764,uniq_00764,37512,porto alegre,RS
+cust_00765,uniq_00765,30643,maceio,AL
+cust_00766,uniq_00766,74526,cuiaba,MT
+cust_00767,uniq_00767,81422,teresina,PI
+cust_00768,uniq_00768,04441,natal,RN
+cust_00769,uniq_00769,87223,teresina,PI
+cust_00770,uniq_00770,04794,vitoria,ES
+cust_00771,uniq_00771,36818,florianopolis,SC
+cust_00772,uniq_00772,45541,goiania,GO
+cust_00773,uniq_00773,01800,fortaleza,CE
+cust_00774,uniq_00774,19776,florianopolis,SC
+cust_00775,uniq_00775,87159,maceio,AL
+cust_00776,uniq_00776,10120,belem,PA
+cust_00777,uniq_00777,98120,curitiba,PR
+cust_00778,uniq_00778,13026,sao paulo,SP
+cust_00779,uniq_00779,29197,joao pessoa,PB
+cust_00780,uniq_00780,56028,belem,PA
+cust_00781,uniq_00781,45681,sao luis,MA
+cust_00782,uniq_00782,49503,florianopolis,SC
+cust_00783,uniq_00783,95581,goiania,GO
+cust_00784,uniq_00784,75395,recife,PE
+cust_00785,uniq_00785,12135,teresina,PI
+cust_00786,uniq_00786,21392,rio de janeiro,RJ
+cust_00787,uniq_00787,99885,florianopolis,SC
+cust_00788,uniq_00788,07522,teresina,PI
+cust_00789,uniq_00789,36665,belo horizonte,MG
+cust_00790,uniq_00790,87761,sao luis,MA
+cust_00791,uniq_00791,64656,cuiaba,MT
+cust_00792,uniq_00792,58939,teresina,PI
+cust_00793,uniq_00793,36804,cuiaba,MT
+cust_00794,uniq_00794,99951,salvador,BA
+cust_00795,uniq_00795,15918,joao pessoa,PB
+cust_00796,uniq_00796,57349,fortaleza,CE
+cust_00797,uniq_00797,38125,porto alegre,RS
+cust_00798,uniq_00798,64783,maceio,AL
+cust_00799,uniq_00799,88442,joao pessoa,PB
+cust_00800,uniq_00800,06952,goiania,GO
+cust_00801,uniq_00801,52807,brasilia,DF
+cust_00802,uniq_00802,08180,teresina,PI
+cust_00803,uniq_00803,27794,sao paulo,SP
+cust_00804,uniq_00804,28686,goiania,GO
+cust_00805,uniq_00805,34491,curitiba,PR
+cust_00806,uniq_00806,44007,goiania,GO
+cust_00807,uniq_00807,02013,porto alegre,RS
+cust_00808,uniq_00808,98912,campo grande,MS
+cust_00809,uniq_00809,24028,cuiaba,MT
+cust_00810,uniq_00810,50834,curitiba,PR
+cust_00811,uniq_00811,93231,natal,RN
+cust_00812,uniq_00812,66570,brasilia,DF
+cust_00813,uniq_00813,88562,natal,RN
+cust_00814,uniq_00814,10447,fortaleza,CE
+cust_00815,uniq_00815,98260,belem,PA
+cust_00816,uniq_00816,58176,rio de janeiro,RJ
+cust_00817,uniq_00817,61260,sao paulo,SP
+cust_00818,uniq_00818,42033,belo horizonte,MG
+cust_00819,uniq_00819,57267,maceio,AL
+cust_00820,uniq_00820,54008,maceio,AL
+cust_00821,uniq_00821,38947,cuiaba,MT
+cust_00822,uniq_00822,54088,porto alegre,RS
+cust_00823,uniq_00823,43568,sao paulo,SP
+cust_00824,uniq_00824,82018,florianopolis,SC
+cust_00825,uniq_00825,91388,sao luis,MA
+cust_00826,uniq_00826,12551,fortaleza,CE
+cust_00827,uniq_00827,14875,cuiaba,MT
+cust_00828,uniq_00828,58104,brasilia,DF
+cust_00829,uniq_00829,53487,maceio,AL
+cust_00830,uniq_00830,11308,joao pessoa,PB
+cust_00831,uniq_00831,41668,belem,PA
+cust_00832,uniq_00832,30041,recife,PE
+cust_00833,uniq_00833,23037,recife,PE
+cust_00834,uniq_00834,67910,belo horizonte,MG
+cust_00835,uniq_00835,70547,porto alegre,RS
+cust_00836,uniq_00836,26415,joao pessoa,PB
+cust_00837,uniq_00837,47019,fortaleza,CE
+cust_00838,uniq_00838,31968,curitiba,PR
+cust_00839,uniq_00839,20194,porto alegre,RS
+cust_00840,uniq_00840,26856,vitoria,ES
+cust_00841,uniq_00841,79957,florianopolis,SC
+cust_00842,uniq_00842,86918,curitiba,PR
+cust_00843,uniq_00843,24218,belo horizonte,MG
+cust_00844,uniq_00844,61811,campo grande,MS
+cust_00845,uniq_00845,76952,maceio,AL
+cust_00846,uniq_00846,90277,sao luis,MA
+cust_00847,uniq_00847,85278,maceio,AL
+cust_00848,uniq_00848,43363,teresina,PI
+cust_00849,uniq_00849,20786,recife,PE
+cust_00850,uniq_00850,09950,sao luis,MA
+cust_00851,uniq_00851,58961,campo grande,MS
+cust_00852,uniq_00852,37002,goiania,GO
+cust_00853,uniq_00853,08362,maceio,AL
+cust_00854,uniq_00854,67497,fortaleza,CE
+cust_00855,uniq_00855,41685,belo horizonte,MG
+cust_00856,uniq_00856,60233,sao luis,MA
+cust_00857,uniq_00857,08456,rio de janeiro,RJ
+cust_00858,uniq_00858,38627,fortaleza,CE
+cust_00859,uniq_00859,85497,belo horizonte,MG
+cust_00860,uniq_00860,81610,belo horizonte,MG
+cust_00861,uniq_00861,67462,teresina,PI
+cust_00862,uniq_00862,61648,belem,PA
+cust_00863,uniq_00863,73655,maceio,AL
+cust_00864,uniq_00864,59947,rio de janeiro,RJ
+cust_00865,uniq_00865,86437,maceio,AL
+cust_00866,uniq_00866,43143,salvador,BA
+cust_00867,uniq_00867,63341,teresina,PI
+cust_00868,uniq_00868,20773,joao pessoa,PB
+cust_00869,uniq_00869,60050,rio de janeiro,RJ
+cust_00870,uniq_00870,46015,porto alegre,RS
+cust_00871,uniq_00871,67132,belo horizonte,MG
+cust_00872,uniq_00872,06130,florianopolis,SC
+cust_00873,uniq_00873,93749,brasilia,DF
+cust_00874,uniq_00874,58595,sao luis,MA
+cust_00875,uniq_00875,69517,joao pessoa,PB
+cust_00876,uniq_00876,21807,teresina,PI
+cust_00877,uniq_00877,49870,fortaleza,CE
+cust_00878,uniq_00878,51779,goiania,GO
+cust_00879,uniq_00879,45350,cuiaba,MT
+cust_00880,uniq_00880,07863,teresina,PI
+cust_00881,uniq_00881,09639,recife,PE
+cust_00882,uniq_00882,13387,recife,PE
+cust_00883,uniq_00883,89916,natal,RN
+cust_00884,uniq_00884,38243,belem,PA
+cust_00885,uniq_00885,95861,vitoria,ES
+cust_00886,uniq_00886,20709,teresina,PI
+cust_00887,uniq_00887,11682,recife,PE
+cust_00888,uniq_00888,87980,maceio,AL
+cust_00889,uniq_00889,46851,curitiba,PR
+cust_00890,uniq_00890,86990,goiania,GO
+cust_00891,uniq_00891,17901,belem,PA
+cust_00892,uniq_00892,93908,teresina,PI
+cust_00893,uniq_00893,41577,belo horizonte,MG
+cust_00894,uniq_00894,50372,natal,RN
+cust_00895,uniq_00895,17750,recife,PE
+cust_00896,uniq_00896,13249,joao pessoa,PB
+cust_00897,uniq_00897,67648,cuiaba,MT
+cust_00898,uniq_00898,03389,fortaleza,CE
+cust_00899,uniq_00899,41483,fortaleza,CE
+cust_00900,uniq_00900,29074,florianopolis,SC
+cust_00901,uniq_00901,64736,recife,PE
+cust_00902,uniq_00902,30693,salvador,BA
+cust_00903,uniq_00903,21308,curitiba,PR
+cust_00904,uniq_00904,39770,belo horizonte,MG
+cust_00905,uniq_00905,67543,porto alegre,RS
+cust_00906,uniq_00906,97815,natal,RN
+cust_00907,uniq_00907,05947,joao pessoa,PB
+cust_00908,uniq_00908,82006,recife,PE
+cust_00909,uniq_00909,79282,curitiba,PR
+cust_00910,uniq_00910,21218,belem,PA
+cust_00911,uniq_00911,24703,florianopolis,SC
+cust_00912,uniq_00912,22697,teresina,PI
+cust_00913,uniq_00913,06726,sao luis,MA
+cust_00914,uniq_00914,48749,cuiaba,MT
+cust_00915,uniq_00915,59222,brasilia,DF
+cust_00916,uniq_00916,38346,teresina,PI
+cust_00917,uniq_00917,31671,sao luis,MA
+cust_00918,uniq_00918,32348,natal,RN
+cust_00919,uniq_00919,62474,goiania,GO
+cust_00920,uniq_00920,49213,salvador,BA
+cust_00921,uniq_00921,58749,maceio,AL
+cust_00922,uniq_00922,37932,sao luis,MA
+cust_00923,uniq_00923,66916,belem,PA
+cust_00924,uniq_00924,55874,joao pessoa,PB
+cust_00925,uniq_00925,27174,florianopolis,SC
+cust_00926,uniq_00926,19140,teresina,PI
+cust_00927,uniq_00927,07839,vitoria,ES
+cust_00928,uniq_00928,49655,campo grande,MS
+cust_00929,uniq_00929,14446,natal,RN
+cust_00930,uniq_00930,17341,joao pessoa,PB
+cust_00931,uniq_00931,11993,goiania,GO
+cust_00932,uniq_00932,36755,florianopolis,SC
+cust_00933,uniq_00933,68286,sao luis,MA
+cust_00934,uniq_00934,58340,curitiba,PR
+cust_00935,uniq_00935,30102,belo horizonte,MG
+cust_00936,uniq_00936,46820,sao luis,MA
+cust_00937,uniq_00937,55381,sao paulo,SP
+cust_00938,uniq_00938,52964,rio de janeiro,RJ
+cust_00939,uniq_00939,50015,joao pessoa,PB
+cust_00940,uniq_00940,51615,brasilia,DF
+cust_00941,uniq_00941,50140,belo horizonte,MG
+cust_00942,uniq_00942,04694,brasilia,DF
+cust_00943,uniq_00943,13987,recife,PE
+cust_00944,uniq_00944,20142,recife,PE
+cust_00945,uniq_00945,06020,curitiba,PR
+cust_00946,uniq_00946,62925,goiania,GO
+cust_00947,uniq_00947,93476,curitiba,PR
+cust_00948,uniq_00948,59799,campo grande,MS
+cust_00949,uniq_00949,01688,teresina,PI
+cust_00950,uniq_00950,03490,belo horizonte,MG
+cust_00951,uniq_00951,29266,vitoria,ES
+cust_00952,uniq_00952,72932,curitiba,PR
+cust_00953,uniq_00953,70176,teresina,PI
+cust_00954,uniq_00954,15573,cuiaba,MT
+cust_00955,uniq_00955,32147,goiania,GO
+cust_00956,uniq_00956,16970,goiania,GO
+cust_00957,uniq_00957,32252,rio de janeiro,RJ
+cust_00958,uniq_00958,84748,cuiaba,MT
+cust_00959,uniq_00959,60914,teresina,PI
+cust_00960,uniq_00960,15530,belo horizonte,MG
+cust_00961,uniq_00961,79215,campo grande,MS
+cust_00962,uniq_00962,03154,natal,RN
+cust_00963,uniq_00963,76372,joao pessoa,PB
+cust_00964,uniq_00964,95181,brasilia,DF
+cust_00965,uniq_00965,39177,curitiba,PR
+cust_00966,uniq_00966,01205,cuiaba,MT
+cust_00967,uniq_00967,47244,teresina,PI
+cust_00968,uniq_00968,75798,brasilia,DF
+cust_00969,uniq_00969,25551,cuiaba,MT
+cust_00970,uniq_00970,69614,belo horizonte,MG
+cust_00971,uniq_00971,09870,fortaleza,CE
+cust_00972,uniq_00972,72313,joao pessoa,PB
+cust_00973,uniq_00973,67535,joao pessoa,PB
+cust_00974,uniq_00974,03665,natal,RN
+cust_00975,uniq_00975,62621,belem,PA
+cust_00976,uniq_00976,84318,rio de janeiro,RJ
+cust_00977,uniq_00977,49929,belem,PA
+cust_00978,uniq_00978,98952,vitoria,ES
+cust_00979,uniq_00979,47805,sao paulo,SP
+cust_00980,uniq_00980,46193,belo horizonte,MG
+cust_00981,uniq_00981,97068,brasilia,DF
+cust_00982,uniq_00982,77271,porto alegre,RS
+cust_00983,uniq_00983,18486,recife,PE
+cust_00984,uniq_00984,47176,rio de janeiro,RJ
+cust_00985,uniq_00985,45374,natal,RN
+cust_00986,uniq_00986,90742,florianopolis,SC
+cust_00987,uniq_00987,92146,sao luis,MA
+cust_00988,uniq_00988,83802,campo grande,MS
+cust_00989,uniq_00989,18675,florianopolis,SC
+cust_00990,uniq_00990,94853,belo horizonte,MG
+cust_00991,uniq_00991,05847,sao luis,MA
+cust_00992,uniq_00992,27422,goiania,GO
+cust_00993,uniq_00993,27144,rio de janeiro,RJ
+cust_00994,uniq_00994,42365,rio de janeiro,RJ
+cust_00995,uniq_00995,68552,goiania,GO
+cust_00996,uniq_00996,72176,belem,PA
+cust_00997,uniq_00997,34202,campo grande,MS
+cust_00998,uniq_00998,99735,rio de janeiro,RJ
+cust_00999,uniq_00999,38501,salvador,BA
+cust_01000,uniq_01000,07265,fortaleza,CE
+cust_01001,uniq_01001,36811,recife,PE
+cust_01002,uniq_01002,49237,porto alegre,RS
+cust_01003,uniq_01003,53431,cuiaba,MT
+cust_01004,uniq_01004,51678,sao luis,MA
+cust_01005,uniq_01005,25486,recife,PE
+cust_01006,uniq_01006,91710,campo grande,MS
+cust_01007,uniq_01007,49148,campo grande,MS
+cust_01008,uniq_01008,35959,joao pessoa,PB
+cust_01009,uniq_01009,96300,belo horizonte,MG
+cust_01010,uniq_01010,11345,cuiaba,MT
+cust_01011,uniq_01011,79964,cuiaba,MT
+cust_01012,uniq_01012,72496,florianopolis,SC
+cust_01013,uniq_01013,43101,goiania,GO
+cust_01014,uniq_01014,11494,porto alegre,RS
+cust_01015,uniq_01015,87628,recife,PE
+cust_01016,uniq_01016,41173,goiania,GO
+cust_01017,uniq_01017,79986,sao luis,MA
+cust_01018,uniq_01018,22842,cuiaba,MT
+cust_01019,uniq_01019,47077,sao luis,MA
+cust_01020,uniq_01020,06551,sao luis,MA
+cust_01021,uniq_01021,81589,fortaleza,CE
+cust_01022,uniq_01022,36986,cuiaba,MT
+cust_01023,uniq_01023,10835,rio de janeiro,RJ
+cust_01024,uniq_01024,48619,belem,PA
+cust_01025,uniq_01025,99290,joao pessoa,PB
+cust_01026,uniq_01026,05081,florianopolis,SC
+cust_01027,uniq_01027,80635,curitiba,PR
+cust_01028,uniq_01028,05561,sao luis,MA
+cust_01029,uniq_01029,09812,curitiba,PR
+cust_01030,uniq_01030,85562,brasilia,DF
+cust_01031,uniq_01031,48467,fortaleza,CE
+cust_01032,uniq_01032,75349,belem,PA
+cust_01033,uniq_01033,80310,rio de janeiro,RJ
+cust_01034,uniq_01034,90006,curitiba,PR
+cust_01035,uniq_01035,49623,sao luis,MA
+cust_01036,uniq_01036,59188,fortaleza,CE
+cust_01037,uniq_01037,76225,belo horizonte,MG
+cust_01038,uniq_01038,70397,curitiba,PR
+cust_01039,uniq_01039,53171,fortaleza,CE
+cust_01040,uniq_01040,86139,recife,PE
+cust_01041,uniq_01041,33717,vitoria,ES
+cust_01042,uniq_01042,04396,porto alegre,RS
+cust_01043,uniq_01043,66410,florianopolis,SC
+cust_01044,uniq_01044,51723,joao pessoa,PB
+cust_01045,uniq_01045,16435,natal,RN
+cust_01046,uniq_01046,35116,vitoria,ES
+cust_01047,uniq_01047,29124,sao luis,MA
+cust_01048,uniq_01048,38431,teresina,PI
+cust_01049,uniq_01049,27237,campo grande,MS
+cust_01050,uniq_01050,18790,porto alegre,RS
+cust_01051,uniq_01051,60250,belo horizonte,MG
+cust_01052,uniq_01052,94502,florianopolis,SC
+cust_01053,uniq_01053,12506,sao luis,MA
+cust_01054,uniq_01054,88535,recife,PE
+cust_01055,uniq_01055,94000,fortaleza,CE
+cust_01056,uniq_01056,73089,belo horizonte,MG
+cust_01057,uniq_01057,39058,natal,RN
+cust_01058,uniq_01058,21644,goiania,GO
+cust_01059,uniq_01059,48381,florianopolis,SC
+cust_01060,uniq_01060,30391,joao pessoa,PB
+cust_01061,uniq_01061,27342,porto alegre,RS
+cust_01062,uniq_01062,32029,curitiba,PR
+cust_01063,uniq_01063,04445,campo grande,MS
+cust_01064,uniq_01064,73616,fortaleza,CE
+cust_01065,uniq_01065,49353,maceio,AL
+cust_01066,uniq_01066,73305,sao luis,MA
+cust_01067,uniq_01067,81209,curitiba,PR
+cust_01068,uniq_01068,09617,belo horizonte,MG
+cust_01069,uniq_01069,53187,goiania,GO
+cust_01070,uniq_01070,69903,campo grande,MS
+cust_01071,uniq_01071,54665,cuiaba,MT
+cust_01072,uniq_01072,10666,maceio,AL
+cust_01073,uniq_01073,42553,curitiba,PR
+cust_01074,uniq_01074,59979,belo horizonte,MG
+cust_01075,uniq_01075,90143,sao luis,MA
+cust_01076,uniq_01076,46156,joao pessoa,PB
+cust_01077,uniq_01077,73260,curitiba,PR
+cust_01078,uniq_01078,24850,maceio,AL
+cust_01079,uniq_01079,57704,curitiba,PR
+cust_01080,uniq_01080,08263,joao pessoa,PB
+cust_01081,uniq_01081,68908,porto alegre,RS
+cust_01082,uniq_01082,40862,curitiba,PR
+cust_01083,uniq_01083,22229,florianopolis,SC
+cust_01084,uniq_01084,93973,recife,PE
+cust_01085,uniq_01085,46353,brasilia,DF
+cust_01086,uniq_01086,38230,joao pessoa,PB
+cust_01087,uniq_01087,33847,belo horizonte,MG
+cust_01088,uniq_01088,84238,salvador,BA
+cust_01089,uniq_01089,36972,natal,RN
+cust_01090,uniq_01090,82922,curitiba,PR
+cust_01091,uniq_01091,81534,goiania,GO
+cust_01092,uniq_01092,13245,natal,RN
+cust_01093,uniq_01093,85015,joao pessoa,PB
+cust_01094,uniq_01094,78569,florianopolis,SC
+cust_01095,uniq_01095,21210,maceio,AL
+cust_01096,uniq_01096,87341,florianopolis,SC
+cust_01097,uniq_01097,95454,teresina,PI
+cust_01098,uniq_01098,45252,teresina,PI
+cust_01099,uniq_01099,06399,maceio,AL
+cust_01100,uniq_01100,11646,sao paulo,SP
+cust_01101,uniq_01101,85076,rio de janeiro,RJ
+cust_01102,uniq_01102,35688,maceio,AL
+cust_01103,uniq_01103,75991,salvador,BA
+cust_01104,uniq_01104,82016,cuiaba,MT
+cust_01105,uniq_01105,66278,sao paulo,SP
+cust_01106,uniq_01106,38967,natal,RN
+cust_01107,uniq_01107,64300,goiania,GO
+cust_01108,uniq_01108,90783,brasilia,DF
+cust_01109,uniq_01109,39985,belem,PA
+cust_01110,uniq_01110,10564,sao luis,MA
+cust_01111,uniq_01111,21719,rio de janeiro,RJ
+cust_01112,uniq_01112,55476,sao luis,MA
+cust_01113,uniq_01113,61875,campo grande,MS
+cust_01114,uniq_01114,45589,salvador,BA
+cust_01115,uniq_01115,19830,teresina,PI
+cust_01116,uniq_01116,95157,recife,PE
+cust_01117,uniq_01117,97233,recife,PE
+cust_01118,uniq_01118,53260,fortaleza,CE
+cust_01119,uniq_01119,49567,curitiba,PR
+cust_01120,uniq_01120,74616,joao pessoa,PB
+cust_01121,uniq_01121,42827,porto alegre,RS
+cust_01122,uniq_01122,62141,brasilia,DF
+cust_01123,uniq_01123,36058,porto alegre,RS
+cust_01124,uniq_01124,33495,sao luis,MA
+cust_01125,uniq_01125,13689,curitiba,PR
+cust_01126,uniq_01126,39038,rio de janeiro,RJ
+cust_01127,uniq_01127,81658,belem,PA
+cust_01128,uniq_01128,33541,cuiaba,MT
+cust_01129,uniq_01129,43917,florianopolis,SC
+cust_01130,uniq_01130,95519,maceio,AL
+cust_01131,uniq_01131,25881,recife,PE
+cust_01132,uniq_01132,66308,florianopolis,SC
+cust_01133,uniq_01133,62186,joao pessoa,PB
+cust_01134,uniq_01134,41441,campo grande,MS
+cust_01135,uniq_01135,04037,campo grande,MS
+cust_01136,uniq_01136,52543,belo horizonte,MG
+cust_01137,uniq_01137,60930,joao pessoa,PB
+cust_01138,uniq_01138,29199,brasilia,DF
+cust_01139,uniq_01139,47254,maceio,AL
+cust_01140,uniq_01140,07624,rio de janeiro,RJ
+cust_01141,uniq_01141,65866,goiania,GO
+cust_01142,uniq_01142,86755,teresina,PI
+cust_01143,uniq_01143,38453,campo grande,MS
+cust_01144,uniq_01144,02071,natal,RN
+cust_01145,uniq_01145,57482,porto alegre,RS
+cust_01146,uniq_01146,35664,curitiba,PR
+cust_01147,uniq_01147,53855,fortaleza,CE
+cust_01148,uniq_01148,06930,fortaleza,CE
+cust_01149,uniq_01149,07705,belem,PA
+cust_01150,uniq_01150,74638,maceio,AL
+cust_01151,uniq_01151,48516,salvador,BA
+cust_01152,uniq_01152,38827,natal,RN
+cust_01153,uniq_01153,51639,belo horizonte,MG
+cust_01154,uniq_01154,60028,joao pessoa,PB
+cust_01155,uniq_01155,37663,natal,RN
+cust_01156,uniq_01156,90181,teresina,PI
+cust_01157,uniq_01157,16572,teresina,PI
+cust_01158,uniq_01158,13672,curitiba,PR
+cust_01159,uniq_01159,49915,belem,PA
+cust_01160,uniq_01160,74116,recife,PE
+cust_01161,uniq_01161,99954,fortaleza,CE
+cust_01162,uniq_01162,27090,curitiba,PR
+cust_01163,uniq_01163,67731,teresina,PI
+cust_01164,uniq_01164,66546,belem,PA
+cust_01165,uniq_01165,06938,rio de janeiro,RJ
+cust_01166,uniq_01166,18961,rio de janeiro,RJ
+cust_01167,uniq_01167,63094,recife,PE
+cust_01168,uniq_01168,60898,joao pessoa,PB
+cust_01169,uniq_01169,80463,curitiba,PR
+cust_01170,uniq_01170,19321,joao pessoa,PB
+cust_01171,uniq_01171,81356,recife,PE
+cust_01172,uniq_01172,22299,recife,PE
+cust_01173,uniq_01173,81805,belem,PA
+cust_01174,uniq_01174,78820,goiania,GO
+cust_01175,uniq_01175,67494,recife,PE
+cust_01176,uniq_01176,70774,joao pessoa,PB
+cust_01177,uniq_01177,93895,campo grande,MS
+cust_01178,uniq_01178,40294,maceio,AL
+cust_01179,uniq_01179,03180,campo grande,MS
+cust_01180,uniq_01180,44416,fortaleza,CE
+cust_01181,uniq_01181,55596,porto alegre,RS
+cust_01182,uniq_01182,41327,maceio,AL
+cust_01183,uniq_01183,79238,sao paulo,SP
+cust_01184,uniq_01184,35803,campo grande,MS
+cust_01185,uniq_01185,76711,maceio,AL
+cust_01186,uniq_01186,95555,brasilia,DF
+cust_01187,uniq_01187,77483,rio de janeiro,RJ
+cust_01188,uniq_01188,23349,campo grande,MS
+cust_01189,uniq_01189,83447,joao pessoa,PB
+cust_01190,uniq_01190,50832,teresina,PI
+cust_01191,uniq_01191,90224,curitiba,PR
+cust_01192,uniq_01192,05138,brasilia,DF
+cust_01193,uniq_01193,92818,maceio,AL
+cust_01194,uniq_01194,26006,porto alegre,RS
+cust_01195,uniq_01195,58807,sao paulo,SP
+cust_01196,uniq_01196,55890,recife,PE
+cust_01197,uniq_01197,55127,curitiba,PR
+cust_01198,uniq_01198,54788,salvador,BA
+cust_01199,uniq_01199,81147,joao pessoa,PB
+cust_01200,uniq_01200,97447,campo grande,MS
+cust_01201,uniq_01201,93507,rio de janeiro,RJ
+cust_01202,uniq_01202,68984,curitiba,PR
+cust_01203,uniq_01203,74516,salvador,BA
+cust_01204,uniq_01204,87799,recife,PE
+cust_01205,uniq_01205,69875,campo grande,MS
+cust_01206,uniq_01206,42124,belem,PA
+cust_01207,uniq_01207,61249,florianopolis,SC
+cust_01208,uniq_01208,45869,natal,RN
+cust_01209,uniq_01209,47437,natal,RN
+cust_01210,uniq_01210,80963,vitoria,ES
+cust_01211,uniq_01211,26200,campo grande,MS
+cust_01212,uniq_01212,37569,brasilia,DF
+cust_01213,uniq_01213,40124,natal,RN
+cust_01214,uniq_01214,40008,brasilia,DF
+cust_01215,uniq_01215,93392,goiania,GO
+cust_01216,uniq_01216,91471,salvador,BA
+cust_01217,uniq_01217,42555,campo grande,MS
+cust_01218,uniq_01218,46718,campo grande,MS
+cust_01219,uniq_01219,95589,natal,RN
+cust_01220,uniq_01220,38721,vitoria,ES
+cust_01221,uniq_01221,76166,porto alegre,RS
+cust_01222,uniq_01222,50767,natal,RN
+cust_01223,uniq_01223,46237,belem,PA
+cust_01224,uniq_01224,39070,curitiba,PR
+cust_01225,uniq_01225,38700,rio de janeiro,RJ
+cust_01226,uniq_01226,46398,belo horizonte,MG
+cust_01227,uniq_01227,86979,sao luis,MA
+cust_01228,uniq_01228,98955,vitoria,ES
+cust_01229,uniq_01229,29047,campo grande,MS
+cust_01230,uniq_01230,71592,salvador,BA
+cust_01231,uniq_01231,74664,vitoria,ES
+cust_01232,uniq_01232,18992,vitoria,ES
+cust_01233,uniq_01233,81698,porto alegre,RS
+cust_01234,uniq_01234,32363,maceio,AL
+cust_01235,uniq_01235,07653,brasilia,DF
+cust_01236,uniq_01236,30579,joao pessoa,PB
+cust_01237,uniq_01237,07880,brasilia,DF
+cust_01238,uniq_01238,55172,porto alegre,RS
+cust_01239,uniq_01239,95025,recife,PE
+cust_01240,uniq_01240,14178,campo grande,MS
+cust_01241,uniq_01241,01679,curitiba,PR
+cust_01242,uniq_01242,21701,natal,RN
+cust_01243,uniq_01243,86575,cuiaba,MT
+cust_01244,uniq_01244,63580,campo grande,MS
+cust_01245,uniq_01245,38649,salvador,BA
+cust_01246,uniq_01246,38409,recife,PE
+cust_01247,uniq_01247,12725,rio de janeiro,RJ
+cust_01248,uniq_01248,31437,maceio,AL
+cust_01249,uniq_01249,97821,natal,RN
+cust_01250,uniq_01250,23946,rio de janeiro,RJ
+cust_01251,uniq_01251,24040,cuiaba,MT
+cust_01252,uniq_01252,53034,rio de janeiro,RJ
+cust_01253,uniq_01253,25420,campo grande,MS
+cust_01254,uniq_01254,05910,goiania,GO
+cust_01255,uniq_01255,40110,sao paulo,SP
+cust_01256,uniq_01256,80007,maceio,AL
+cust_01257,uniq_01257,44914,porto alegre,RS
+cust_01258,uniq_01258,60552,goiania,GO
+cust_01259,uniq_01259,69723,natal,RN
+cust_01260,uniq_01260,18589,campo grande,MS
+cust_01261,uniq_01261,62344,joao pessoa,PB
+cust_01262,uniq_01262,26272,vitoria,ES
+cust_01263,uniq_01263,44343,porto alegre,RS
+cust_01264,uniq_01264,96829,florianopolis,SC
+cust_01265,uniq_01265,85972,sao luis,MA
+cust_01266,uniq_01266,95188,vitoria,ES
+cust_01267,uniq_01267,02846,florianopolis,SC
+cust_01268,uniq_01268,39669,recife,PE
+cust_01269,uniq_01269,89395,maceio,AL
+cust_01270,uniq_01270,24002,salvador,BA
+cust_01271,uniq_01271,84719,teresina,PI
+cust_01272,uniq_01272,57059,belem,PA
+cust_01273,uniq_01273,43982,joao pessoa,PB
+cust_01274,uniq_01274,53538,belo horizonte,MG
+cust_01275,uniq_01275,25219,porto alegre,RS
+cust_01276,uniq_01276,63580,curitiba,PR
+cust_01277,uniq_01277,33512,recife,PE
+cust_01278,uniq_01278,35181,sao paulo,SP
+cust_01279,uniq_01279,31870,belem,PA
+cust_01280,uniq_01280,99796,sao luis,MA
+cust_01281,uniq_01281,44204,vitoria,ES
+cust_01282,uniq_01282,77344,goiania,GO
+cust_01283,uniq_01283,02498,maceio,AL
+cust_01284,uniq_01284,86679,vitoria,ES
+cust_01285,uniq_01285,91802,fortaleza,CE
+cust_01286,uniq_01286,09142,brasilia,DF
+cust_01287,uniq_01287,62000,porto alegre,RS
+cust_01288,uniq_01288,21934,goiania,GO
+cust_01289,uniq_01289,90925,belem,PA
+cust_01290,uniq_01290,93216,joao pessoa,PB
+cust_01291,uniq_01291,91477,goiania,GO
+cust_01292,uniq_01292,84717,porto alegre,RS
+cust_01293,uniq_01293,49174,goiania,GO
+cust_01294,uniq_01294,29947,teresina,PI
+cust_01295,uniq_01295,18507,brasilia,DF
+cust_01296,uniq_01296,21078,campo grande,MS
+cust_01297,uniq_01297,99007,sao luis,MA
+cust_01298,uniq_01298,49971,teresina,PI
+cust_01299,uniq_01299,93004,cuiaba,MT
+cust_01300,uniq_01300,62712,natal,RN
+cust_01301,uniq_01301,88044,natal,RN
+cust_01302,uniq_01302,33435,salvador,BA
+cust_01303,uniq_01303,11730,teresina,PI
+cust_01304,uniq_01304,59556,joao pessoa,PB
+cust_01305,uniq_01305,93244,joao pessoa,PB
+cust_01306,uniq_01306,11237,fortaleza,CE
+cust_01307,uniq_01307,15707,maceio,AL
+cust_01308,uniq_01308,72781,rio de janeiro,RJ
+cust_01309,uniq_01309,27497,joao pessoa,PB
+cust_01310,uniq_01310,71341,maceio,AL
+cust_01311,uniq_01311,22566,curitiba,PR
+cust_01312,uniq_01312,69202,recife,PE
+cust_01313,uniq_01313,16235,sao luis,MA
+cust_01314,uniq_01314,94967,salvador,BA
+cust_01315,uniq_01315,65071,maceio,AL
+cust_01316,uniq_01316,67895,belo horizonte,MG
+cust_01317,uniq_01317,08292,sao luis,MA
+cust_01318,uniq_01318,18294,sao luis,MA
+cust_01319,uniq_01319,55450,joao pessoa,PB
+cust_01320,uniq_01320,74912,sao luis,MA
+cust_01321,uniq_01321,74242,rio de janeiro,RJ
+cust_01322,uniq_01322,89181,sao luis,MA
+cust_01323,uniq_01323,95801,goiania,GO
+cust_01324,uniq_01324,52897,sao paulo,SP
+cust_01325,uniq_01325,01395,vitoria,ES
+cust_01326,uniq_01326,76800,salvador,BA
+cust_01327,uniq_01327,06936,belo horizonte,MG
+cust_01328,uniq_01328,46158,cuiaba,MT
+cust_01329,uniq_01329,71931,belo horizonte,MG
+cust_01330,uniq_01330,10046,rio de janeiro,RJ
+cust_01331,uniq_01331,05159,campo grande,MS
+cust_01332,uniq_01332,54591,goiania,GO
+cust_01333,uniq_01333,18750,florianopolis,SC
+cust_01334,uniq_01334,50081,cuiaba,MT
+cust_01335,uniq_01335,59790,belem,PA
+cust_01336,uniq_01336,50236,belem,PA
+cust_01337,uniq_01337,90486,belo horizonte,MG
+cust_01338,uniq_01338,18431,natal,RN
+cust_01339,uniq_01339,16549,fortaleza,CE
+cust_01340,uniq_01340,71419,florianopolis,SC
+cust_01341,uniq_01341,70316,belem,PA
+cust_01342,uniq_01342,96401,curitiba,PR
+cust_01343,uniq_01343,01455,brasilia,DF
+cust_01344,uniq_01344,40107,sao paulo,SP
+cust_01345,uniq_01345,89276,sao luis,MA
+cust_01346,uniq_01346,56591,natal,RN
+cust_01347,uniq_01347,50712,natal,RN
+cust_01348,uniq_01348,33441,brasilia,DF
+cust_01349,uniq_01349,46371,sao luis,MA
+cust_01350,uniq_01350,37129,curitiba,PR
+cust_01351,uniq_01351,96030,salvador,BA
+cust_01352,uniq_01352,05222,porto alegre,RS
+cust_01353,uniq_01353,81599,cuiaba,MT
+cust_01354,uniq_01354,32544,sao paulo,SP
+cust_01355,uniq_01355,09819,salvador,BA
+cust_01356,uniq_01356,78849,porto alegre,RS
+cust_01357,uniq_01357,59515,rio de janeiro,RJ
+cust_01358,uniq_01358,89083,teresina,PI
+cust_01359,uniq_01359,33077,rio de janeiro,RJ
+cust_01360,uniq_01360,53725,rio de janeiro,RJ
+cust_01361,uniq_01361,31715,sao luis,MA
+cust_01362,uniq_01362,29477,natal,RN
+cust_01363,uniq_01363,19367,rio de janeiro,RJ
+cust_01364,uniq_01364,38914,joao pessoa,PB
+cust_01365,uniq_01365,96881,brasilia,DF
+cust_01366,uniq_01366,42799,maceio,AL
+cust_01367,uniq_01367,79370,maceio,AL
+cust_01368,uniq_01368,32051,recife,PE
+cust_01369,uniq_01369,19777,goiania,GO
+cust_01370,uniq_01370,29972,joao pessoa,PB
+cust_01371,uniq_01371,40387,cuiaba,MT
+cust_01372,uniq_01372,08989,vitoria,ES
+cust_01373,uniq_01373,78550,natal,RN
+cust_01374,uniq_01374,83050,florianopolis,SC
+cust_01375,uniq_01375,73856,cuiaba,MT
+cust_01376,uniq_01376,07145,campo grande,MS
+cust_01377,uniq_01377,85320,fortaleza,CE
+cust_01378,uniq_01378,69742,belem,PA
+cust_01379,uniq_01379,92266,recife,PE
+cust_01380,uniq_01380,54511,cuiaba,MT
+cust_01381,uniq_01381,40306,curitiba,PR
+cust_01382,uniq_01382,25101,belem,PA
+cust_01383,uniq_01383,63065,natal,RN
+cust_01384,uniq_01384,30536,brasilia,DF
+cust_01385,uniq_01385,93743,goiania,GO
+cust_01386,uniq_01386,61689,curitiba,PR
+cust_01387,uniq_01387,74713,rio de janeiro,RJ
+cust_01388,uniq_01388,55592,cuiaba,MT
+cust_01389,uniq_01389,70467,natal,RN
+cust_01390,uniq_01390,51910,curitiba,PR
+cust_01391,uniq_01391,34422,brasilia,DF
+cust_01392,uniq_01392,44288,salvador,BA
+cust_01393,uniq_01393,59954,belo horizonte,MG
+cust_01394,uniq_01394,13119,fortaleza,CE
+cust_01395,uniq_01395,95972,natal,RN
+cust_01396,uniq_01396,07755,salvador,BA
+cust_01397,uniq_01397,50436,vitoria,ES
+cust_01398,uniq_01398,80026,teresina,PI
+cust_01399,uniq_01399,10539,rio de janeiro,RJ
+cust_01400,uniq_01400,78015,salvador,BA
+cust_01401,uniq_01401,29444,natal,RN
+cust_01402,uniq_01402,28379,campo grande,MS
+cust_01403,uniq_01403,40739,recife,PE
+cust_01404,uniq_01404,28762,sao paulo,SP
+cust_01405,uniq_01405,98186,salvador,BA
+cust_01406,uniq_01406,98894,porto alegre,RS
+cust_01407,uniq_01407,32797,campo grande,MS
+cust_01408,uniq_01408,93244,teresina,PI
+cust_01409,uniq_01409,52987,salvador,BA
+cust_01410,uniq_01410,73362,brasilia,DF
+cust_01411,uniq_01411,38101,recife,PE
+cust_01412,uniq_01412,62112,belem,PA
+cust_01413,uniq_01413,86029,natal,RN
+cust_01414,uniq_01414,41425,fortaleza,CE
+cust_01415,uniq_01415,48139,vitoria,ES
+cust_01416,uniq_01416,66179,joao pessoa,PB
+cust_01417,uniq_01417,13924,sao luis,MA
+cust_01418,uniq_01418,42973,campo grande,MS
+cust_01419,uniq_01419,49589,salvador,BA
+cust_01420,uniq_01420,55254,recife,PE
+cust_01421,uniq_01421,74731,rio de janeiro,RJ
+cust_01422,uniq_01422,98157,brasilia,DF
+cust_01423,uniq_01423,03125,curitiba,PR
+cust_01424,uniq_01424,73523,vitoria,ES
+cust_01425,uniq_01425,76909,maceio,AL
+cust_01426,uniq_01426,39691,cuiaba,MT
+cust_01427,uniq_01427,26715,curitiba,PR
+cust_01428,uniq_01428,31149,recife,PE
+cust_01429,uniq_01429,75683,belem,PA
+cust_01430,uniq_01430,66444,brasilia,DF
+cust_01431,uniq_01431,86800,natal,RN
+cust_01432,uniq_01432,34728,recife,PE
+cust_01433,uniq_01433,95838,campo grande,MS
+cust_01434,uniq_01434,61401,campo grande,MS
+cust_01435,uniq_01435,97045,florianopolis,SC
+cust_01436,uniq_01436,23185,fortaleza,CE
+cust_01437,uniq_01437,95412,curitiba,PR
+cust_01438,uniq_01438,65004,natal,RN
+cust_01439,uniq_01439,72058,florianopolis,SC
+cust_01440,uniq_01440,69674,rio de janeiro,RJ
+cust_01441,uniq_01441,10742,rio de janeiro,RJ
+cust_01442,uniq_01442,01836,rio de janeiro,RJ
+cust_01443,uniq_01443,19021,cuiaba,MT
+cust_01444,uniq_01444,09908,brasilia,DF
+cust_01445,uniq_01445,02198,curitiba,PR
+cust_01446,uniq_01446,67287,salvador,BA
+cust_01447,uniq_01447,49916,sao luis,MA
+cust_01448,uniq_01448,81980,rio de janeiro,RJ
+cust_01449,uniq_01449,64334,teresina,PI
+cust_01450,uniq_01450,03061,campo grande,MS
+cust_01451,uniq_01451,70758,sao paulo,SP
+cust_01452,uniq_01452,54914,natal,RN
+cust_01453,uniq_01453,03192,sao paulo,SP
+cust_01454,uniq_01454,95659,joao pessoa,PB
+cust_01455,uniq_01455,71220,vitoria,ES
+cust_01456,uniq_01456,03246,goiania,GO
+cust_01457,uniq_01457,92469,joao pessoa,PB
+cust_01458,uniq_01458,24496,cuiaba,MT
+cust_01459,uniq_01459,13624,porto alegre,RS
+cust_01460,uniq_01460,20516,joao pessoa,PB
+cust_01461,uniq_01461,26156,brasilia,DF
+cust_01462,uniq_01462,70003,teresina,PI
+cust_01463,uniq_01463,47457,vitoria,ES
+cust_01464,uniq_01464,53022,vitoria,ES
+cust_01465,uniq_01465,49896,belo horizonte,MG
+cust_01466,uniq_01466,61161,belem,PA
+cust_01467,uniq_01467,32877,maceio,AL
+cust_01468,uniq_01468,40318,brasilia,DF
+cust_01469,uniq_01469,86686,belo horizonte,MG
+cust_01470,uniq_01470,13255,rio de janeiro,RJ
+cust_01471,uniq_01471,50710,belem,PA
+cust_01472,uniq_01472,73443,belem,PA
+cust_01473,uniq_01473,08355,campo grande,MS
+cust_01474,uniq_01474,93123,sao paulo,SP
+cust_01475,uniq_01475,11837,florianopolis,SC
+cust_01476,uniq_01476,57873,campo grande,MS
+cust_01477,uniq_01477,75167,recife,PE
+cust_01478,uniq_01478,70226,porto alegre,RS
+cust_01479,uniq_01479,31115,rio de janeiro,RJ
+cust_01480,uniq_01480,91739,salvador,BA
+cust_01481,uniq_01481,63324,maceio,AL
+cust_01482,uniq_01482,07102,vitoria,ES
+cust_01483,uniq_01483,90709,belo horizonte,MG
+cust_01484,uniq_01484,72176,vitoria,ES
+cust_01485,uniq_01485,87259,maceio,AL
+cust_01486,uniq_01486,24508,rio de janeiro,RJ
+cust_01487,uniq_01487,03052,recife,PE
+cust_01488,uniq_01488,77943,salvador,BA
+cust_01489,uniq_01489,99599,curitiba,PR
+cust_01490,uniq_01490,11084,belem,PA
+cust_01491,uniq_01491,22292,goiania,GO
+cust_01492,uniq_01492,32519,maceio,AL
+cust_01493,uniq_01493,52007,maceio,AL
+cust_01494,uniq_01494,44480,natal,RN
+cust_01495,uniq_01495,97959,belem,PA
+cust_01496,uniq_01496,91349,curitiba,PR
+cust_01497,uniq_01497,66639,belo horizonte,MG
+cust_01498,uniq_01498,08038,fortaleza,CE
+cust_01499,uniq_01499,58290,porto alegre,RS
+cust_01500,uniq_01500,10963,brasilia,DF
+cust_01501,uniq_01501,80320,recife,PE
+cust_01502,uniq_01502,79067,teresina,PI
+cust_01503,uniq_01503,43778,belem,PA
+cust_01504,uniq_01504,84115,sao paulo,SP
+cust_01505,uniq_01505,60054,vitoria,ES
+cust_01506,uniq_01506,30902,campo grande,MS
+cust_01507,uniq_01507,73487,fortaleza,CE
+cust_01508,uniq_01508,57603,belem,PA
+cust_01509,uniq_01509,90088,florianopolis,SC
+cust_01510,uniq_01510,87595,maceio,AL
+cust_01511,uniq_01511,12232,belem,PA
+cust_01512,uniq_01512,39715,teresina,PI
+cust_01513,uniq_01513,94468,brasilia,DF
+cust_01514,uniq_01514,11752,belo horizonte,MG
+cust_01515,uniq_01515,21214,vitoria,ES
+cust_01516,uniq_01516,94280,belem,PA
+cust_01517,uniq_01517,97948,curitiba,PR
+cust_01518,uniq_01518,42507,belem,PA
+cust_01519,uniq_01519,14965,fortaleza,CE
+cust_01520,uniq_01520,01680,belo horizonte,MG
+cust_01521,uniq_01521,59292,goiania,GO
+cust_01522,uniq_01522,36358,fortaleza,CE
+cust_01523,uniq_01523,18367,porto alegre,RS
+cust_01524,uniq_01524,25561,belo horizonte,MG
+cust_01525,uniq_01525,59830,cuiaba,MT
+cust_01526,uniq_01526,73710,natal,RN
+cust_01527,uniq_01527,54483,joao pessoa,PB
+cust_01528,uniq_01528,04442,porto alegre,RS
+cust_01529,uniq_01529,47388,belo horizonte,MG
+cust_01530,uniq_01530,13198,natal,RN
+cust_01531,uniq_01531,79386,teresina,PI
+cust_01532,uniq_01532,51493,recife,PE
+cust_01533,uniq_01533,39253,sao paulo,SP
+cust_01534,uniq_01534,51829,cuiaba,MT
+cust_01535,uniq_01535,96006,belo horizonte,MG
+cust_01536,uniq_01536,32816,natal,RN
+cust_01537,uniq_01537,69302,maceio,AL
+cust_01538,uniq_01538,90825,florianopolis,SC
+cust_01539,uniq_01539,23216,belem,PA
+cust_01540,uniq_01540,36247,curitiba,PR
+cust_01541,uniq_01541,36180,goiania,GO
+cust_01542,uniq_01542,20127,campo grande,MS
+cust_01543,uniq_01543,22916,belo horizonte,MG
+cust_01544,uniq_01544,37170,cuiaba,MT
+cust_01545,uniq_01545,40289,cuiaba,MT
+cust_01546,uniq_01546,11082,campo grande,MS
+cust_01547,uniq_01547,33990,fortaleza,CE
+cust_01548,uniq_01548,95489,brasilia,DF
+cust_01549,uniq_01549,78831,campo grande,MS
+cust_01550,uniq_01550,26630,teresina,PI
+cust_01551,uniq_01551,15021,sao luis,MA
+cust_01552,uniq_01552,40932,curitiba,PR
+cust_01553,uniq_01553,52864,sao paulo,SP
+cust_01554,uniq_01554,82289,recife,PE
+cust_01555,uniq_01555,44193,belem,PA
+cust_01556,uniq_01556,44874,sao luis,MA
+cust_01557,uniq_01557,86332,cuiaba,MT
+cust_01558,uniq_01558,18842,teresina,PI
+cust_01559,uniq_01559,43030,goiania,GO
+cust_01560,uniq_01560,92133,teresina,PI
+cust_01561,uniq_01561,63784,salvador,BA
+cust_01562,uniq_01562,24283,recife,PE
+cust_01563,uniq_01563,42830,belem,PA
+cust_01564,uniq_01564,97321,goiania,GO
+cust_01565,uniq_01565,76481,campo grande,MS
+cust_01566,uniq_01566,43714,brasilia,DF
+cust_01567,uniq_01567,37739,belem,PA
+cust_01568,uniq_01568,48843,belem,PA
+cust_01569,uniq_01569,74905,porto alegre,RS
+cust_01570,uniq_01570,78624,salvador,BA
+cust_01571,uniq_01571,24583,natal,RN
+cust_01572,uniq_01572,04527,natal,RN
+cust_01573,uniq_01573,93847,sao luis,MA
+cust_01574,uniq_01574,58469,salvador,BA
+cust_01575,uniq_01575,91811,goiania,GO
+cust_01576,uniq_01576,54627,belo horizonte,MG
+cust_01577,uniq_01577,19242,campo grande,MS
+cust_01578,uniq_01578,32722,goiania,GO
+cust_01579,uniq_01579,87332,vitoria,ES
+cust_01580,uniq_01580,94747,curitiba,PR
+cust_01581,uniq_01581,50412,cuiaba,MT
+cust_01582,uniq_01582,59860,belo horizonte,MG
+cust_01583,uniq_01583,63814,teresina,PI
+cust_01584,uniq_01584,53534,maceio,AL
+cust_01585,uniq_01585,67402,natal,RN
+cust_01586,uniq_01586,72256,cuiaba,MT
+cust_01587,uniq_01587,48124,rio de janeiro,RJ
+cust_01588,uniq_01588,78833,natal,RN
+cust_01589,uniq_01589,15335,belo horizonte,MG
+cust_01590,uniq_01590,87193,brasilia,DF
+cust_01591,uniq_01591,22802,fortaleza,CE
+cust_01592,uniq_01592,06806,teresina,PI
+cust_01593,uniq_01593,85545,maceio,AL
+cust_01594,uniq_01594,99655,belem,PA
+cust_01595,uniq_01595,57420,recife,PE
+cust_01596,uniq_01596,02382,porto alegre,RS
+cust_01597,uniq_01597,34913,porto alegre,RS
+cust_01598,uniq_01598,67935,brasilia,DF
+cust_01599,uniq_01599,74137,joao pessoa,PB
+cust_01600,uniq_01600,91133,maceio,AL
+cust_01601,uniq_01601,29971,maceio,AL
+cust_01602,uniq_01602,50036,sao luis,MA
+cust_01603,uniq_01603,61694,belem,PA
+cust_01604,uniq_01604,91496,maceio,AL
+cust_01605,uniq_01605,20758,joao pessoa,PB
+cust_01606,uniq_01606,04219,fortaleza,CE
+cust_01607,uniq_01607,14703,campo grande,MS
+cust_01608,uniq_01608,55522,goiania,GO
+cust_01609,uniq_01609,16213,belo horizonte,MG
+cust_01610,uniq_01610,46656,curitiba,PR
+cust_01611,uniq_01611,45966,goiania,GO
+cust_01612,uniq_01612,28114,sao luis,MA
+cust_01613,uniq_01613,64298,joao pessoa,PB
+cust_01614,uniq_01614,63411,fortaleza,CE
+cust_01615,uniq_01615,58431,porto alegre,RS
+cust_01616,uniq_01616,42800,sao luis,MA
+cust_01617,uniq_01617,40356,belo horizonte,MG
+cust_01618,uniq_01618,94163,rio de janeiro,RJ
+cust_01619,uniq_01619,03960,porto alegre,RS
+cust_01620,uniq_01620,85930,recife,PE
+cust_01621,uniq_01621,89754,porto alegre,RS
+cust_01622,uniq_01622,98057,florianopolis,SC
+cust_01623,uniq_01623,68632,brasilia,DF
+cust_01624,uniq_01624,73339,florianopolis,SC
+cust_01625,uniq_01625,44383,florianopolis,SC
+cust_01626,uniq_01626,56885,natal,RN
+cust_01627,uniq_01627,31389,sao luis,MA
+cust_01628,uniq_01628,83543,belem,PA
+cust_01629,uniq_01629,25430,florianopolis,SC
+cust_01630,uniq_01630,52849,cuiaba,MT
+cust_01631,uniq_01631,97650,sao paulo,SP
+cust_01632,uniq_01632,26863,teresina,PI
+cust_01633,uniq_01633,78621,sao luis,MA
+cust_01634,uniq_01634,51965,cuiaba,MT
+cust_01635,uniq_01635,93371,sao paulo,SP
+cust_01636,uniq_01636,27972,salvador,BA
+cust_01637,uniq_01637,99608,vitoria,ES
+cust_01638,uniq_01638,76674,belo horizonte,MG
+cust_01639,uniq_01639,71371,porto alegre,RS
+cust_01640,uniq_01640,48945,florianopolis,SC
+cust_01641,uniq_01641,26830,recife,PE
+cust_01642,uniq_01642,15936,sao luis,MA
+cust_01643,uniq_01643,88910,vitoria,ES
+cust_01644,uniq_01644,70168,campo grande,MS
+cust_01645,uniq_01645,79246,recife,PE
+cust_01646,uniq_01646,81125,belem,PA
+cust_01647,uniq_01647,77939,belem,PA
+cust_01648,uniq_01648,46603,porto alegre,RS
+cust_01649,uniq_01649,61012,fortaleza,CE
+cust_01650,uniq_01650,23613,teresina,PI
+cust_01651,uniq_01651,81541,goiania,GO
+cust_01652,uniq_01652,12108,maceio,AL
+cust_01653,uniq_01653,42049,curitiba,PR
+cust_01654,uniq_01654,32270,porto alegre,RS
+cust_01655,uniq_01655,16328,goiania,GO
+cust_01656,uniq_01656,49929,florianopolis,SC
+cust_01657,uniq_01657,67954,curitiba,PR
+cust_01658,uniq_01658,55819,belem,PA
+cust_01659,uniq_01659,19070,teresina,PI
+cust_01660,uniq_01660,51293,maceio,AL
+cust_01661,uniq_01661,25347,cuiaba,MT
+cust_01662,uniq_01662,84296,campo grande,MS
+cust_01663,uniq_01663,91889,natal,RN
+cust_01664,uniq_01664,73733,florianopolis,SC
+cust_01665,uniq_01665,65178,florianopolis,SC
+cust_01666,uniq_01666,19388,goiania,GO
+cust_01667,uniq_01667,42232,florianopolis,SC
+cust_01668,uniq_01668,82187,sao luis,MA
+cust_01669,uniq_01669,48059,rio de janeiro,RJ
+cust_01670,uniq_01670,64518,sao paulo,SP
+cust_01671,uniq_01671,26575,curitiba,PR
+cust_01672,uniq_01672,74607,belem,PA
+cust_01673,uniq_01673,86599,joao pessoa,PB
+cust_01674,uniq_01674,54626,campo grande,MS
+cust_01675,uniq_01675,55477,campo grande,MS
+cust_01676,uniq_01676,65054,sao luis,MA
+cust_01677,uniq_01677,11835,florianopolis,SC
+cust_01678,uniq_01678,05044,maceio,AL
+cust_01679,uniq_01679,39284,brasilia,DF
+cust_01680,uniq_01680,37025,rio de janeiro,RJ
+cust_01681,uniq_01681,71465,brasilia,DF
+cust_01682,uniq_01682,23047,goiania,GO
+cust_01683,uniq_01683,75140,sao luis,MA
+cust_01684,uniq_01684,73053,campo grande,MS
+cust_01685,uniq_01685,15838,joao pessoa,PB
+cust_01686,uniq_01686,15969,maceio,AL
+cust_01687,uniq_01687,72186,vitoria,ES
+cust_01688,uniq_01688,72046,fortaleza,CE
+cust_01689,uniq_01689,95238,rio de janeiro,RJ
+cust_01690,uniq_01690,72611,sao luis,MA
+cust_01691,uniq_01691,56725,salvador,BA
+cust_01692,uniq_01692,97467,porto alegre,RS
+cust_01693,uniq_01693,40021,brasilia,DF
+cust_01694,uniq_01694,59947,rio de janeiro,RJ
+cust_01695,uniq_01695,46688,vitoria,ES
+cust_01696,uniq_01696,58549,belo horizonte,MG
+cust_01697,uniq_01697,32056,porto alegre,RS
+cust_01698,uniq_01698,97680,salvador,BA
+cust_01699,uniq_01699,91326,maceio,AL
+cust_01700,uniq_01700,94159,fortaleza,CE
+cust_01701,uniq_01701,83938,teresina,PI
+cust_01702,uniq_01702,22755,cuiaba,MT
+cust_01703,uniq_01703,19249,teresina,PI
+cust_01704,uniq_01704,28124,salvador,BA
+cust_01705,uniq_01705,75720,rio de janeiro,RJ
+cust_01706,uniq_01706,70767,fortaleza,CE
+cust_01707,uniq_01707,79231,vitoria,ES
+cust_01708,uniq_01708,23069,natal,RN
+cust_01709,uniq_01709,93281,recife,PE
+cust_01710,uniq_01710,38923,goiania,GO
+cust_01711,uniq_01711,36041,maceio,AL
+cust_01712,uniq_01712,90037,joao pessoa,PB
+cust_01713,uniq_01713,18771,porto alegre,RS
+cust_01714,uniq_01714,08770,cuiaba,MT
+cust_01715,uniq_01715,86969,vitoria,ES
+cust_01716,uniq_01716,92937,curitiba,PR
+cust_01717,uniq_01717,33725,curitiba,PR
+cust_01718,uniq_01718,94243,curitiba,PR
+cust_01719,uniq_01719,33447,recife,PE
+cust_01720,uniq_01720,65154,belem,PA
+cust_01721,uniq_01721,76684,curitiba,PR
+cust_01722,uniq_01722,83288,vitoria,ES
+cust_01723,uniq_01723,50174,cuiaba,MT
+cust_01724,uniq_01724,10898,sao luis,MA
+cust_01725,uniq_01725,53802,belo horizonte,MG
+cust_01726,uniq_01726,99278,joao pessoa,PB
+cust_01727,uniq_01727,92056,vitoria,ES
+cust_01728,uniq_01728,60597,fortaleza,CE
+cust_01729,uniq_01729,43898,campo grande,MS
+cust_01730,uniq_01730,01324,maceio,AL
+cust_01731,uniq_01731,96804,belo horizonte,MG
+cust_01732,uniq_01732,84209,sao luis,MA
+cust_01733,uniq_01733,09300,fortaleza,CE
+cust_01734,uniq_01734,53129,natal,RN
+cust_01735,uniq_01735,57314,salvador,BA
+cust_01736,uniq_01736,65843,salvador,BA
+cust_01737,uniq_01737,43318,vitoria,ES
+cust_01738,uniq_01738,45270,goiania,GO
+cust_01739,uniq_01739,76750,natal,RN
+cust_01740,uniq_01740,75205,curitiba,PR
+cust_01741,uniq_01741,46054,campo grande,MS
+cust_01742,uniq_01742,07021,rio de janeiro,RJ
+cust_01743,uniq_01743,83074,porto alegre,RS
+cust_01744,uniq_01744,03134,sao luis,MA
+cust_01745,uniq_01745,21707,porto alegre,RS
+cust_01746,uniq_01746,60836,sao luis,MA
+cust_01747,uniq_01747,57072,sao paulo,SP
+cust_01748,uniq_01748,91255,salvador,BA
+cust_01749,uniq_01749,86196,curitiba,PR
+cust_01750,uniq_01750,21837,goiania,GO
+cust_01751,uniq_01751,13234,vitoria,ES
+cust_01752,uniq_01752,33819,fortaleza,CE
+cust_01753,uniq_01753,49738,belo horizonte,MG
+cust_01754,uniq_01754,07787,florianopolis,SC
+cust_01755,uniq_01755,82999,belem,PA
+cust_01756,uniq_01756,96156,goiania,GO
+cust_01757,uniq_01757,57260,brasilia,DF
+cust_01758,uniq_01758,93235,belo horizonte,MG
+cust_01759,uniq_01759,01142,porto alegre,RS
+cust_01760,uniq_01760,63496,salvador,BA
+cust_01761,uniq_01761,18393,belo horizonte,MG
+cust_01762,uniq_01762,30647,maceio,AL
+cust_01763,uniq_01763,90126,joao pessoa,PB
+cust_01764,uniq_01764,02217,sao luis,MA
+cust_01765,uniq_01765,92173,sao paulo,SP
+cust_01766,uniq_01766,16806,recife,PE
+cust_01767,uniq_01767,91968,cuiaba,MT
+cust_01768,uniq_01768,63613,curitiba,PR
+cust_01769,uniq_01769,31008,belo horizonte,MG
+cust_01770,uniq_01770,12708,belem,PA
+cust_01771,uniq_01771,14526,porto alegre,RS
+cust_01772,uniq_01772,49177,recife,PE
+cust_01773,uniq_01773,18973,goiania,GO
+cust_01774,uniq_01774,99717,belem,PA
+cust_01775,uniq_01775,85092,curitiba,PR
+cust_01776,uniq_01776,09966,curitiba,PR
+cust_01777,uniq_01777,74831,joao pessoa,PB
+cust_01778,uniq_01778,80995,sao paulo,SP
+cust_01779,uniq_01779,58684,florianopolis,SC
+cust_01780,uniq_01780,95690,fortaleza,CE
+cust_01781,uniq_01781,83323,salvador,BA
+cust_01782,uniq_01782,54963,curitiba,PR
+cust_01783,uniq_01783,90989,teresina,PI
+cust_01784,uniq_01784,29474,sao luis,MA
+cust_01785,uniq_01785,14168,belo horizonte,MG
+cust_01786,uniq_01786,99624,curitiba,PR
+cust_01787,uniq_01787,78276,porto alegre,RS
+cust_01788,uniq_01788,47076,belem,PA
+cust_01789,uniq_01789,42222,cuiaba,MT
+cust_01790,uniq_01790,33477,curitiba,PR
+cust_01791,uniq_01791,85491,vitoria,ES
+cust_01792,uniq_01792,33527,belo horizonte,MG
+cust_01793,uniq_01793,79774,natal,RN
+cust_01794,uniq_01794,95526,teresina,PI
+cust_01795,uniq_01795,38345,teresina,PI
+cust_01796,uniq_01796,87298,sao paulo,SP
+cust_01797,uniq_01797,27928,goiania,GO
+cust_01798,uniq_01798,80551,joao pessoa,PB
+cust_01799,uniq_01799,25726,joao pessoa,PB
+cust_01800,uniq_01800,39737,belem,PA
+cust_01801,uniq_01801,32370,rio de janeiro,RJ
+cust_01802,uniq_01802,51578,campo grande,MS
+cust_01803,uniq_01803,32599,porto alegre,RS
+cust_01804,uniq_01804,84634,campo grande,MS
+cust_01805,uniq_01805,10307,teresina,PI
+cust_01806,uniq_01806,02581,joao pessoa,PB
+cust_01807,uniq_01807,42480,fortaleza,CE
+cust_01808,uniq_01808,51703,curitiba,PR
+cust_01809,uniq_01809,56163,maceio,AL
+cust_01810,uniq_01810,72612,fortaleza,CE
+cust_01811,uniq_01811,62736,florianopolis,SC
+cust_01812,uniq_01812,03187,belo horizonte,MG
+cust_01813,uniq_01813,09851,maceio,AL
+cust_01814,uniq_01814,35365,sao paulo,SP
+cust_01815,uniq_01815,06220,salvador,BA
+cust_01816,uniq_01816,53163,rio de janeiro,RJ
+cust_01817,uniq_01817,38550,joao pessoa,PB
+cust_01818,uniq_01818,55451,joao pessoa,PB
+cust_01819,uniq_01819,92987,cuiaba,MT
+cust_01820,uniq_01820,11803,belem,PA
+cust_01821,uniq_01821,71471,natal,RN
+cust_01822,uniq_01822,21012,teresina,PI
+cust_01823,uniq_01823,11957,vitoria,ES
+cust_01824,uniq_01824,11357,goiania,GO
+cust_01825,uniq_01825,27633,joao pessoa,PB
+cust_01826,uniq_01826,71305,curitiba,PR
+cust_01827,uniq_01827,52213,recife,PE
+cust_01828,uniq_01828,84138,maceio,AL
+cust_01829,uniq_01829,41654,belo horizonte,MG
+cust_01830,uniq_01830,96677,cuiaba,MT
+cust_01831,uniq_01831,08589,brasilia,DF
+cust_01832,uniq_01832,12300,brasilia,DF
+cust_01833,uniq_01833,16202,cuiaba,MT
+cust_01834,uniq_01834,81254,sao luis,MA
+cust_01835,uniq_01835,08212,teresina,PI
+cust_01836,uniq_01836,88304,goiania,GO
+cust_01837,uniq_01837,16655,florianopolis,SC
+cust_01838,uniq_01838,93785,sao paulo,SP
+cust_01839,uniq_01839,92946,curitiba,PR
+cust_01840,uniq_01840,22473,sao paulo,SP
+cust_01841,uniq_01841,46443,campo grande,MS
+cust_01842,uniq_01842,68793,joao pessoa,PB
+cust_01843,uniq_01843,22884,vitoria,ES
+cust_01844,uniq_01844,17637,fortaleza,CE
+cust_01845,uniq_01845,97067,vitoria,ES
+cust_01846,uniq_01846,04847,porto alegre,RS
+cust_01847,uniq_01847,57272,recife,PE
+cust_01848,uniq_01848,69662,vitoria,ES
+cust_01849,uniq_01849,35465,belo horizonte,MG
+cust_01850,uniq_01850,83251,maceio,AL
+cust_01851,uniq_01851,66031,belo horizonte,MG
+cust_01852,uniq_01852,67949,sao luis,MA
+cust_01853,uniq_01853,08266,fortaleza,CE
+cust_01854,uniq_01854,75302,campo grande,MS
+cust_01855,uniq_01855,49193,florianopolis,SC
+cust_01856,uniq_01856,34438,florianopolis,SC
+cust_01857,uniq_01857,76223,porto alegre,RS
+cust_01858,uniq_01858,30937,porto alegre,RS
+cust_01859,uniq_01859,01336,joao pessoa,PB
+cust_01860,uniq_01860,02610,rio de janeiro,RJ
+cust_01861,uniq_01861,07026,brasilia,DF
+cust_01862,uniq_01862,48707,campo grande,MS
+cust_01863,uniq_01863,20671,belem,PA
+cust_01864,uniq_01864,05635,florianopolis,SC
+cust_01865,uniq_01865,94588,natal,RN
+cust_01866,uniq_01866,30427,cuiaba,MT
+cust_01867,uniq_01867,33540,recife,PE
+cust_01868,uniq_01868,95409,cuiaba,MT
+cust_01869,uniq_01869,36554,recife,PE
+cust_01870,uniq_01870,75912,belo horizonte,MG
+cust_01871,uniq_01871,16650,fortaleza,CE
+cust_01872,uniq_01872,89254,joao pessoa,PB
+cust_01873,uniq_01873,24507,rio de janeiro,RJ
+cust_01874,uniq_01874,68603,brasilia,DF
+cust_01875,uniq_01875,53550,rio de janeiro,RJ
+cust_01876,uniq_01876,61960,belo horizonte,MG
+cust_01877,uniq_01877,41723,goiania,GO
+cust_01878,uniq_01878,12322,recife,PE
+cust_01879,uniq_01879,60866,natal,RN
+cust_01880,uniq_01880,49354,sao paulo,SP
+cust_01881,uniq_01881,39219,salvador,BA
+cust_01882,uniq_01882,40834,maceio,AL
+cust_01883,uniq_01883,32795,teresina,PI
+cust_01884,uniq_01884,49270,sao luis,MA
+cust_01885,uniq_01885,65665,maceio,AL
+cust_01886,uniq_01886,97005,salvador,BA
+cust_01887,uniq_01887,33129,natal,RN
+cust_01888,uniq_01888,01835,curitiba,PR
+cust_01889,uniq_01889,04133,cuiaba,MT
+cust_01890,uniq_01890,71981,brasilia,DF
+cust_01891,uniq_01891,84354,fortaleza,CE
+cust_01892,uniq_01892,44911,sao paulo,SP
+cust_01893,uniq_01893,87154,sao paulo,SP
+cust_01894,uniq_01894,97741,belem,PA
+cust_01895,uniq_01895,14624,goiania,GO
+cust_01896,uniq_01896,70443,salvador,BA
+cust_01897,uniq_01897,56026,brasilia,DF
+cust_01898,uniq_01898,08850,campo grande,MS
+cust_01899,uniq_01899,94277,curitiba,PR
+cust_01900,uniq_01900,13193,vitoria,ES
+cust_01901,uniq_01901,31339,rio de janeiro,RJ
+cust_01902,uniq_01902,55140,joao pessoa,PB
+cust_01903,uniq_01903,61091,fortaleza,CE
+cust_01904,uniq_01904,77122,belo horizonte,MG
+cust_01905,uniq_01905,67247,porto alegre,RS
+cust_01906,uniq_01906,84521,curitiba,PR
+cust_01907,uniq_01907,10808,belem,PA
+cust_01908,uniq_01908,75425,maceio,AL
+cust_01909,uniq_01909,58014,rio de janeiro,RJ
+cust_01910,uniq_01910,32034,curitiba,PR
+cust_01911,uniq_01911,35208,goiania,GO
+cust_01912,uniq_01912,52505,recife,PE
+cust_01913,uniq_01913,42688,recife,PE
+cust_01914,uniq_01914,36645,sao luis,MA
+cust_01915,uniq_01915,10789,brasilia,DF
+cust_01916,uniq_01916,18840,salvador,BA
+cust_01917,uniq_01917,15283,maceio,AL
+cust_01918,uniq_01918,14848,curitiba,PR
+cust_01919,uniq_01919,59925,florianopolis,SC
+cust_01920,uniq_01920,42160,sao luis,MA
+cust_01921,uniq_01921,16825,cuiaba,MT
+cust_01922,uniq_01922,47961,natal,RN
+cust_01923,uniq_01923,60233,salvador,BA
+cust_01924,uniq_01924,61731,goiania,GO
+cust_01925,uniq_01925,16717,vitoria,ES
+cust_01926,uniq_01926,21658,belo horizonte,MG
+cust_01927,uniq_01927,93367,goiania,GO
+cust_01928,uniq_01928,06286,teresina,PI
+cust_01929,uniq_01929,43964,salvador,BA
+cust_01930,uniq_01930,12955,curitiba,PR
+cust_01931,uniq_01931,47627,brasilia,DF
+cust_01932,uniq_01932,68300,belem,PA
+cust_01933,uniq_01933,89759,rio de janeiro,RJ
+cust_01934,uniq_01934,35100,goiania,GO
+cust_01935,uniq_01935,05073,florianopolis,SC
+cust_01936,uniq_01936,60270,belem,PA
+cust_01937,uniq_01937,99052,natal,RN
+cust_01938,uniq_01938,33748,natal,RN
+cust_01939,uniq_01939,61560,porto alegre,RS
+cust_01940,uniq_01940,19322,porto alegre,RS
+cust_01941,uniq_01941,02567,porto alegre,RS
+cust_01942,uniq_01942,30135,rio de janeiro,RJ
+cust_01943,uniq_01943,26969,curitiba,PR
+cust_01944,uniq_01944,49790,belem,PA
+cust_01945,uniq_01945,77326,belo horizonte,MG
+cust_01946,uniq_01946,34924,maceio,AL
+cust_01947,uniq_01947,03857,belo horizonte,MG
+cust_01948,uniq_01948,26919,belo horizonte,MG
+cust_01949,uniq_01949,17880,sao luis,MA
+cust_01950,uniq_01950,44456,belo horizonte,MG
+cust_01951,uniq_01951,06596,porto alegre,RS
+cust_01952,uniq_01952,07637,sao luis,MA
+cust_01953,uniq_01953,76220,florianopolis,SC
+cust_01954,uniq_01954,95952,cuiaba,MT
+cust_01955,uniq_01955,66028,belem,PA
+cust_01956,uniq_01956,51165,sao paulo,SP
+cust_01957,uniq_01957,23650,cuiaba,MT
+cust_01958,uniq_01958,29143,fortaleza,CE
+cust_01959,uniq_01959,37042,florianopolis,SC
+cust_01960,uniq_01960,59459,vitoria,ES
+cust_01961,uniq_01961,05541,curitiba,PR
+cust_01962,uniq_01962,82156,teresina,PI
+cust_01963,uniq_01963,33215,teresina,PI
+cust_01964,uniq_01964,66390,goiania,GO
+cust_01965,uniq_01965,73179,cuiaba,MT
+cust_01966,uniq_01966,08992,campo grande,MS
+cust_01967,uniq_01967,37670,belo horizonte,MG
+cust_01968,uniq_01968,18987,belem,PA
+cust_01969,uniq_01969,27143,cuiaba,MT
+cust_01970,uniq_01970,33656,joao pessoa,PB
+cust_01971,uniq_01971,03559,natal,RN
+cust_01972,uniq_01972,94502,belem,PA
+cust_01973,uniq_01973,63873,fortaleza,CE
+cust_01974,uniq_01974,64527,natal,RN
+cust_01975,uniq_01975,75141,fortaleza,CE
+cust_01976,uniq_01976,43153,joao pessoa,PB
+cust_01977,uniq_01977,36446,belem,PA
+cust_01978,uniq_01978,04416,florianopolis,SC
+cust_01979,uniq_01979,79265,recife,PE
+cust_01980,uniq_01980,04840,brasilia,DF
+cust_01981,uniq_01981,08679,vitoria,ES
+cust_01982,uniq_01982,70393,campo grande,MS
+cust_01983,uniq_01983,77544,fortaleza,CE
+cust_01984,uniq_01984,21922,brasilia,DF
+cust_01985,uniq_01985,33487,porto alegre,RS
+cust_01986,uniq_01986,35934,brasilia,DF
+cust_01987,uniq_01987,97607,natal,RN
+cust_01988,uniq_01988,29758,rio de janeiro,RJ
+cust_01989,uniq_01989,51911,maceio,AL
+cust_01990,uniq_01990,23768,fortaleza,CE
+cust_01991,uniq_01991,32005,florianopolis,SC
+cust_01992,uniq_01992,42681,maceio,AL
+cust_01993,uniq_01993,78537,fortaleza,CE
+cust_01994,uniq_01994,93202,sao paulo,SP
+cust_01995,uniq_01995,75403,fortaleza,CE
+cust_01996,uniq_01996,19625,maceio,AL
+cust_01997,uniq_01997,25672,maceio,AL
+cust_01998,uniq_01998,72057,campo grande,MS
+cust_01999,uniq_01999,24010,goiania,GO
+cust_02000,uniq_02000,05975,campo grande,MS

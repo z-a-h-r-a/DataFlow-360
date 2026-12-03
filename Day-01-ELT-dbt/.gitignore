@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# dbt artefacts
+target/
+dbt_packages/
+logs/
+package-lock.yml
+
+# DuckDB databases
+outputs/*.duckdb
+outputs/*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editors
+.env
+.DS_Store
+.idea/
+.vscode/

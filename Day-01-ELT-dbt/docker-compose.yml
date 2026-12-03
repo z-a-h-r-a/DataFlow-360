@@ -1,0 +1,10 @@
+services:
+  dbt:
+    build:
+      context: .
+    image: day01-elt-dbt:latest
+    environment:
+      DBT_PROFILES_DIR: /app/profiles
+    volumes:
+      - ./outputs:/app/outputs
+    command: ["dbt", "build"]
