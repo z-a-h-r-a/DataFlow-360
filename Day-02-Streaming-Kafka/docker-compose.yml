@@ -1,0 +1,195 @@
+name: streampulse
+
+# ---------------------------------------------------------------------------
+# StreamPulse - real-time e-commerce + streaming platform.
+# Phase 2: core infrastructure (PostgreSQL + Kafka KRaft + topic bootstrap).
+# Application services are added in later phases.
+# ---------------------------------------------------------------------------
+
+services:
+  postgres:
+    image: postgres:16.4-alpine
+    container_name: streampulse-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-streampulse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-streampulse}
+      POSTGRES_DB: ${POSTGRES_DB:-streampulse}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: streampulse-kafka
+    restart: unless-stopped
+    environment:
+      CLUSTER_ID: "4L6g3nShT-eMCtK--X86sw"
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      # Internal (compose network) + external (host tools) listeners.
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    ports:
+      - "29092:29092"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1 || exit 1",
+        ]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 20s
+
+  kafka-init:
+    image: apache/kafka:3.8.0
+    container_name: streampulse-kafka-init
+    depends_on:
+      kafka:
+        condition: service_healthy
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        echo "Creating StreamPulse topics..."
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 \
+          --create --if-not-exists --topic "$${KAFKA_TOPIC_ORDERS}" \
+          --partitions 3 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 \
+          --create --if-not-exists --topic "$${KAFKA_TOPIC_ORDER_STATUS}" \
+          --partitions 3 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 \
+          --create --if-not-exists --topic "$${KAFKA_TOPIC_REJECTED}" \
+          --partitions 1 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --list
+        echo "Topics ready."
+    environment:
+      KAFKA_TOPIC_ORDERS: ${KAFKA_TOPIC_ORDERS:-orders}
+      KAFKA_TOPIC_ORDER_STATUS: ${KAFKA_TOPIC_ORDER_STATUS:-order-status-events}
+      KAFKA_TOPIC_REJECTED: ${KAFKA_TOPIC_REJECTED:-rejected-events}
+    restart: "no"
+
+  backend:
+    build:
+      context: ./backend
+    image: streampulse-backend:latest
+    container_name: streampulse-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      RUN_MIGRATIONS: "1"
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - media_data:/app/media
+      - ./outputs:/app/outputs
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        ["CMD-SHELL", "curl -fsS http://localhost:8000/api/monitoring/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 25s
+
+  outbox-worker:
+    image: streampulse-backend:latest
+    build:
+      context: ./backend
+    container_name: streampulse-outbox-worker
+    restart: unless-stopped
+    command: ["python", "-m", "app.services.outbox_worker"]
+    env_file:
+      - .env
+    environment:
+      RUN_MIGRATIONS: "0"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  event-consumer:
+    image: streampulse-backend:latest
+    build:
+      context: ./backend
+    container_name: streampulse-event-consumer
+    restart: unless-stopped
+    command: ["python", "-m", "app.services.event_consumer"]
+    env_file:
+      - .env
+    environment:
+      RUN_MIGRATIONS: "0"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  spark:
+    build:
+      context: ./streaming
+    image: streampulse-spark:latest
+    container_name: streampulse-spark
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./outputs:/app/outputs
+      - checkpoints_data:/app/checkpoints
+    ports:
+      - "${SPARK_UI_PORT:-8081}:4040"
+    depends_on:
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_completed_successfully
+      backend:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+    image: streampulse-frontend:latest
+    container_name: streampulse-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-8088}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+    name: streampulse_postgres_data
+  kafka_data:
+    name: streampulse_kafka_data
+  media_data:
+    name: streampulse_media_data
+  checkpoints_data:
+    name: streampulse_checkpoints_data

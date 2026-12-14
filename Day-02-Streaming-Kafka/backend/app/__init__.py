@@ -1,0 +1,1 @@
+"""StreamPulse backend application package."""

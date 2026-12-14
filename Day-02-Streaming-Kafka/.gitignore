@@ -1,0 +1,17 @@
+# Runtime outputs and Spark state
+outputs/*
+!outputs/.gitkeep
+checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Test artifacts
+backend/tests/test.db
+backend/tests/test_media/
+backend/tests/test_outputs/
+backend/.pytest_cache/
+
+# Local env and logs
+.env
+*.log
